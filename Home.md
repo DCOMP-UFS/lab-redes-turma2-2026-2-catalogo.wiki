@@ -9,65 +9,134 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 
 ### 🧭 Navegação Rápida por Categoria
 
-[📊 Monitoramento e Disponibilidade](#-monitoramento-e-disponibilidade) • [🛡️ Segurança e Controle de Acesso](#%EF%B8%8F-segurança-e-controle-de-acesso) • [📡 Gestão de Wi-Fi e Conectividade](#-gestão-de-wi-fi-e-conectividade) • [🗂️ Inventário e Chamados (ITSM)](#%EF%B8%8F-inventário-e-chamados-itsm) • [💾 Backup e Continuidade](#-backup-e-continuidade)
+[📁 Compartilhamento de Arquivos](#-compartilhamento-de-arquivos) • [💬 Comunicação, Presença e Social](#-comunicação-presença-e-social) • [📊 Dados e BI](#-dados-e-bi) • [🎨 Mídias e Visualização](#-mídias-e-visualização) • [🛡️ Monitoramento e Segurança](#%EF%B8%8F-monitoramento-e-segurança) • [⚡ Produtividade e Gestão Web](#-produtividade-e-gestão-web) • [🤖 Serviços de IA / Cloud](#-serviços-de-ia--cloud) • [🌐 Serviços Web / E-commerce / Forms](#-serviços-web--e-commerce--forms)
 
 ---
 
-## 📊 Monitoramento e Disponibilidade
-*Soluções para acompanhar a saúde da internet, evitar quedas repentinas e identificar lentidão na rede.*
+## 📁 Compartilhamento de Arquivos
+*Soluções para armazenamento, sincronização, organização e transferência segura de documentos.*
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **Viu Pro** *(Exemplo)* |  *(Carlos Souza)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./NetWatch-Pro) |
-| **[Nome do Serviço]** |  *(Nome do Aluno)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
+| **AcervoUno** | *(ANA JÚLIA BARBOSA FONTES DE SOUZA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./AcervoUno) |
+| **Mynva** | *(DAVI SANTOS DO NASCIMENTO)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Mynva) |
+| **LabCofre** | *(IAGO LUCAS SANTOS MARQUES DE SOUZA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./LabCofre) |
+| **Mnevora** | *(MACIELE RAMOS TEIXEIRA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Mnevora) |
+| **BentoPDF** | *(RAFAEL SOUZA PRATA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./BentoPDF) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
 
 ---
 
-## 🛡️ Segurança e Controle de Acesso
-*Soluções para proteger dados da empresa, bloquear sites indevidos e controlar quem acessa a rede.*
+## 💬 Comunicação, Presença e Social
+*Soluções para integração de equipes, mensageria, alertas e presença digital corporativa.*
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **ShieldGate Corp** *(Exemplo)* | SeguraNet TI *(Maria Clara)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./ShieldGate-Corp) |
-| **[Nome do Serviço]** |  *(Nome do Aluno)* | 🔴 Alto *(acima de R$ 200.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
+| **FOPTIC Conecta** | *(ARIEL SANTOS SOUZA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./FOPTIC-Conecta) |
+| **Alertalab** | *(MARCOS VINICIOS ASSUNCAO NERY SANTOS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Alertalab) |
+| **Falanx Lab** | *(RENNER DO NASCIMENTO BRITO)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Falanx-Lab) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
 
 ---
 
-## 📡 Gestão de Wi-Fi e Conectividade
-*Soluções para organizar redes sem fio corporativas, portal de visitantes e equilíbrio de sinal.*
+## 📊 Dados e BI
+*Soluções para análise de indicadores, painéis gerenciais, geoprocessamento e inteligência de negócios.*
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **AirFlower Business** *(Exemplo)* | *(João Pedro)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./AirFlow-Business) |
-| **[Nome do Serviço]** | *(Nome do Aluno)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
+| **RotaRelevo** | *(CHRISTIAN WILL SILVA SANTOS NUNES)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./RotaRelevo) |
+| **GeoPainel** | *(DOUGLAS DE OLIVEIRA DEDA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./GeoPainel) |
+| **PainelEpi** | *(EDUARDO FERREIRA BOMFIM FILHO)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./PainelEpi) |
+| **L'Esporte DataStudio** | *(GIOVANI BARROS LUNA GOMES)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./LEsporte-DataStudio) |
+| **EcoDataLab** | *(JOAO LUCAS MACHADO DA SILVA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./EcoDataLab) |
+| **VerbaClara** | *(MARCUS ANTONIO MARTINS OLIVEIRA JÚNIOR)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./VerbaClara) |
+| **DataPlay** | *(SIBELE OLIVEIRA CRUZ)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./DataPlay) |
+| **HabitaData** | *(THAYLA ALMEIDA FIGUEIREDO)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./HabitaData) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
 
 ---
 
-## 🗂️ Inventário e Chamados (ITSM)
-*Soluções para catalogar computadores, controlar licenças e organizar o atendimento técnico interno.*
+## 🎨 Mídias e Visualização
+*Soluções para gestão de acervos digitais, conteúdo visual, fluxos de mídia e observatórios.*
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **AssetController 360** *(Exemplo)* | *(Ana Silva)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./AssetControl-360) |
-| **[Nome do Serviço]** |  *(Nome do Aluno)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
+| **Miudário** | *(ANGELO DE SOUSA MUTTI)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Miudario) |
+| **ZooFlow** | *(DAVISON DE JESUS SANTOS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./ZooFlow) |
+| **Pinoted** | *(EDUARDO CURCINO MONTEIRO FILHO)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Pinoted) |
+| **Patrivium** | *(JOSÉ ALBERTO CAMPOS GÓIS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Patrivium) |
+| **Observatório Rural** | *(KAROL STHEFANNY DA CRUZ MENEZES)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Observatorio-Rural) |
+| **IntraUp** | *(RAUANY INGRID SANTOS DE JESUS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./IntraUp) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
 
 ---
 
-## 💾 Backup e Continuidade
-*Soluções para cópias de segurança automáticas e recuperação rápida de arquivos locais.*
+## 🛡️ Monitoramento e Segurança
+*Soluções para acompanhar a saúde da rede, proteger dados, gerenciar senhas e controlar acessos.*
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **Safety Local** *(Exemplo)* | *(Lucas Lima)* | 🔴 Alto *(acima de R$ 200.000)* | [📘 Acessar Manual](./SafeVault-Local) |
-| **[Nome do Serviço]** |  *(Nome do Aluno)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
+| **UrbanSense** | *(ADAM GUILHERME MENDES LIMA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./UrbanSense) |
+| **ConnectGeo** | *(BRENNO PHELIPE SILVA DOS SANTOS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./ConnectGeo) |
+| **SCCPRemote** | *(GIAN GLAUBERTY SANTOS NASCIMENTO)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./SCCPRemote) |
+| **AegisDNS** | *(PAULO HENRIQUE CARVALHO DE ANDRADE)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./AegisDNS) |
+| **LinkVigia** | *(PEDRO MIGUEL CASTRO FRANÇA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./LinkVigia) |
+| **RPR ShieldGeo** | *(RIAN PURIFICAÇÃO DE OLIVEIRA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./RPR-ShieldGeo) |
+| **Activy Watch** | *(WANESSA SILVA SANTOS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Activy-Watch) |
+| **SenhaFacil** | *(YAGO HENNER NUNES DORIA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./SenhaFacil) |
+
+⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
+
+---
+
+## ⚡ Produtividade e Gestão Web
+*Soluções para organização de tarefas, atendimento, documentação e eficiência operacional.*
+
+| Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
+| :--- | :--- | :---: | :---: |
+| **AcervoLab** | *(ARTUR JOSÉ SOARES SANTOS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./AcervoLab-Artur) |
+| **Caju Tecnologia** | *(LUAN FELIX DE JESUS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Caju-Tecnologia) |
+| **Shine-PDF** | *(MARIANE MARTINS SANTOS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Shine-PDF) |
+| **Anotiva** | *(NYCOLLY SOUZA SENA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Anotiva) |
+| **PsyTalk** | *(PAULO HENRIQUE DOS SANTOS REIS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./PsyTalk) |
+| **GerenciaLab** | *(RODRIGO NUNES DE SANTANA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./GerenciaLab) |
+| **CustódiaTech** | *(RYAN DIAS DOS SANTOS NASCIMENTO)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./CustodiaTech) |
+| **AcervoLab** | *(THIAGO MECENA SILVA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./AcervoLab-Thiago) |
+
+⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
+
+---
+
+## 🤖 Serviços de IA / Cloud
+*Soluções baseadas em inteligência artificial, automação inteligente e computação em nuvem.*
+
+| Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
+| :--- | :--- | :---: | :---: |
+| **PesquisaAI** | *(MICHAEL ALVES DOS SANTOS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./PesquisaAI) |
+
+⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
+
+---
+
+## 🌐 Serviços Web / E-commerce / Forms
+*Soluções para portais web, comércio eletrônico, coleta de dados e formulários digitais.*
+
+| Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
+| :--- | :--- | :---: | :---: |
+| **UrbaniSE** | *(ANDRE CONCEICAO DA SILVA FILHO)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./UrbaniSE) |
+| **TerraDrop** | *(ARTHUR SOARES SANTANA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./TerraDrop) |
+| **Produto1** | *(CAIO ALOISIO ANDRADE SILVA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Produto1) |
+| **NexoColeta** | *(FERNANDA SILVA FARIAS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./NexoColeta) |
+| **Produto2** | *(IASMIN VICTÓRIA TEIXEIRA BARRETO)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Produto2) |
+| **Produto3** | *(IURI MAURICIO MAIA PEREIRA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Produto3) |
+| **Produto4** | *(PABLO VINÍCIUS VIEIRA SANTOS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Produto4) |
+| **Produto5** | *(SILAS SANTOS DA SILVA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Produto5) |
+| **Produto6** | *(VINICIUS MORAIS SOUZA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Produto6) |
+| **NutriColeta** | *(YAN VICTOR ARAUJO DO NASCIMENTO)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./NutriColeta) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
 
@@ -77,3 +146,4 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 * 🟢 **Baixo (até R$ 50.000):** Utiliza computadores já existentes ou exige apenas um Mini PC básico.
 * 🟡 **Médio (R$ 50.000 a R$ 200.000):** Exige um computador dedicado de porte intermediário ou adição de switches/roteadores compatíveis.
 * 🔴 **Alto (acima de R$ 200.000):** Exige servidor local dedicado de maior capacidade, armazenamento redundante ou múltiplos equipamentos de rede.
+
