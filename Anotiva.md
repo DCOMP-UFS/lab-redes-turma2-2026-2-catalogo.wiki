@@ -1,4 +1,4 @@
-# Manual Executivo: Anotiva -- Plataforma de Documentação Colaborativa do LCMEP
+# Manual Executivo: Anotiva 
 
 > **Empresa Fornecedora:** Nycolly Souza Sena\
 > **Instituição:** Universidade Federal de Sergipe (UFS)\
