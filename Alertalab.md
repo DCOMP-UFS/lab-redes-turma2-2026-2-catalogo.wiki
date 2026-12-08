@@ -46,7 +46,7 @@ Para que nossa equipe instale o sistema e ele opere de forma contínua e segura 
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso (Nuvem):** `http://32.202.71.31:8000`
+* **Link de Acesso (Nuvem):** `http://32.200.161.160:8000`
 * **Usuário:** Não exigido no modo de avaliação (acesso direto pela chave de configuração)
 * **Chave de Demonstração:** `lab-ct09-ct12`
 
