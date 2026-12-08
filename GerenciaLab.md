@@ -50,8 +50,9 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, sua institui�
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração:
 
-- **Link de Acesso (Nuvem):** `https://plane.so` (versão gratuita em nuvem para avaliação)
-- **Usuário de teste:** Crie uma conta gratuita no site acima para explorar
+- **Link de Acesso (AWS):** `http://ec2-18-234-60-47.compute-1.amazonaws.com/`
+- **Usuário de teste:** rodrigo.santana@dcomp.ufs.br
+- **Senha:** 3eQ1s\S^2G|:
 
 ### Roteiro de Avaliação Rápida (3 minutos):
 
