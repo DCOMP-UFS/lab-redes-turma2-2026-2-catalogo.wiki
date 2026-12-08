@@ -100,3 +100,8 @@ A demonstração depende de a instância acadêmica estar ligada. O endereço p�
 - **Continuidade:** o ambiente atual possui procedimento de backup local diário agendado e geração manual de cópias confirmada. A execução depende de a instância estar ligada no horário programado. A restauração integral, o armazenamento externo de backups e a validação do script revisado em uma nova instância ainda não foram testados ou implementados, conforme a documentação técnica.
 
 **Documentação complementar:** [Repositório do projeto Patrivium](https://github.com/DCOMP-UFS/lab-redes-turma2-2026-2-repo-albertocampos2003), contendo análise de requisitos, projetos lógico e físico, orçamento, scripts de infraestrutura e procedimentos de operação e recuperação.
+### Vídeo de demonstração e treinamento
+
+Para facilitar a utilização da solução, foi disponibilizado um vídeo de demonstração e treinamento de usuários do Patrivium.
+
+**Acesso ao vídeo:** [[Patrivium — Demonstração e Treinamento](https://youtu.be/7ZQEkmjczzw)](https://youtu.be/7ZQEkmjczzw)
