@@ -47,7 +47,7 @@ Para que nossa equipe instale o sistema e ele opere com alta estabilidade atende
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode avaliar o comportamento do sistema através do nosso ambiente de demonstração hospedado na nuvem:
 
-- 🌐 **Página de Apresentação do Produto:** `http://3.80.93.71/` 
+- 🌐 **Página de Apresentação do Produto:** `http://54.197.96.47` 
 - 🖥️ **Console Administrativo Monitorado:** `http://3.80.93.71:8080/admin`
 - 💻 **Terminal de Demonstração (Simulação de Acesso):** `ssh -p 2222 admin@3.80.93.71`
 - 👤 **Usuário de Teste:** `admin`
