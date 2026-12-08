@@ -103,7 +103,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 | **Shine-PDF** | *(MARIANE MARTINS SANTOS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Shine-PDF) |
 | **Anotiva** | *(NYCOLLY SOUZA SENA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Anotiva) |
 | **PsyTalk** | *(PAULO HENRIQUE DOS SANTOS REIS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./PsyTalk) |
-| **GerenciaLab** | *(RODRIGO NUNES DE SANTANA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./GerenciaLab) |
+| **GerenciaLab** | *(RODRIGO NUNES DE SANTANA)* | 🔴 Alto *(Acima de R$ 200.000)* | [📘 Acessar Manual](./GerenciaLab) |
 | **CustódiaTech** | *(RYAN DIAS DOS SANTOS NASCIMENTO)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./CustodiaTech) |
 | **AcervoLab** | *(THIAGO MECENA SILVA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./AcervoLab-Thiago) |
 
