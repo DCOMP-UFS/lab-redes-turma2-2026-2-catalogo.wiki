@@ -51,7 +51,7 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, sua empresa p
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso (Nuvem):** `http://54.196.149.26:8080`
+* **Link de Acesso (Nuvem):** [http://54.196.149.26:8080](http://54.196.149.26:8080)
 * **Usuário:** `demonstracao@user.com`
 * **Senha:** `senhas5`
 
