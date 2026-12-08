@@ -51,7 +51,7 @@ Para que nossa equipe instale o **IntranetUp** e ele opere de forma contínua e 
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar a experiência de navegação e visualização do **IntranetUp** através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso (Nuvem):** `[http://3.82.120.153](http://3.82.120.153)`[cite: 2, 4]
+* **Link de Acesso (Nuvem):** `[http://34.205.18.245`
 * **Usuário:** *Acesso aberto para leitura (não exige login no modo demonstração)*
 * **Senha:** *Não aplicável*
 
