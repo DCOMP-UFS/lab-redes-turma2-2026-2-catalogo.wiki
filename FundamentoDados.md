@@ -62,9 +62,9 @@ O planejamento considera ainda um ponto para câmera IP e outro para telefone. Q
 
 O laboratório AWS não possui endereço fixo neste manual. Para agendar uma demonstração, solicite à equipe, por canal seguro e no momento do acesso, o endereço vigente e as credenciais autorizadas. Não compartilhe credenciais e não utilize dados pessoais ou confidenciais na demonstração.
 
-* **Endereço:** fornecido pela equipe por canal seguro no momento da demonstração.
+* **Endereço:** [InvenioRDM](http://34.234.76.188/).
 * **E-mail de acesso:** `admin@propec.br`.
-* **Senha:** não registrada neste manual; forneça-a somente por um canal seguro aos participantes autorizados.
+* **Senha:** Admin12345!
 * **Disponibilidade:** laboratório temporário, sujeito a interrupções; não há garantia de operação contínua ou 24/7.
 
 ### Roteiro de avaliação
