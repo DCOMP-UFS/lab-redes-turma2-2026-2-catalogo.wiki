@@ -92,9 +92,8 @@ A conta de demonstração e as funcionalidades visíveis dependem das permissõe
 
 ## 5. Suporte e implantação
 
-- **Empresa responsável pela implantação:** [nome da empresa/equipe]
+- **Empresa responsável pela implantação:** [Davi Santos Do Nascimento]
 - **Consultor técnico:** [Davi Santos Do Nascimento]
-- **Canal de suporte:** [e-mail ou telefone institucional]
 - **Prazo estimado para instalação local:** **2 a 3 dias úteis**, após disponibilização dos equipamentos, acesso técnico ao ambiente e definição dos requisitos de rede; não inclui aquisição ou obras de infraestrutura.
 - **Escopo da entrega:** serviço configurado, perfis iniciais de usuário, biblioteca de testes, acesso HTTPS, rotina de backup documentada e orientação operacional.
 - **Aceite:** validação de acesso, busca, visualização de livros autorizados, controle de permissões, backup e procedimento de restauração.
@@ -102,5 +101,3 @@ A conta de demonstração e as funcionalidades visíveis dependem das permissõe
 A instalação e a configuração poderão ser acompanhadas de proposta de suporte contínuo, com responsabilidades, periodicidade de manutenção e condições de atendimento definidas em instrumento próprio.
 
 ---
-
-*Manual Executivo — Mynva. Material comercial e informativo. As especificações e estimativas financeiras deverão ser validadas para cada implantação.*
