@@ -1,6 +1,6 @@
 Solução local de governança e automação de dados para o LABES (DCOMP / Departamento de Estatística — UFS Campus Lagarto, Sala 201 do Prédio CT-12, 72,63 m²).
 
-- **Consultoria:** CAAS
+- **Consultoria:** [Caio Aloisio Andrade Silva]
 - **Implantação:** Local, na infraestrutura física da sala.
 
 ## 1. O que é e o que resolve
