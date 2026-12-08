@@ -50,7 +50,7 @@ Para que nossa equipe instale o sistema e ele atenda simultaneamente até 48 pes
 
 Antes de adquirir os equipamentos ou agendar a instalação local, a coordenação pode testar todas as funcionalidades da plataforma através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso (Nuvem):** [http://100.49.212.0:8888](http://100.49.212.0:8888)
+* **Link de Acesso (Nuvem):** http://100.49.212.0
 * **Chave / Token de Acesso:** jupyterlab
 
 ### Roteiro de Avaliação Rápida (3 minutos):
