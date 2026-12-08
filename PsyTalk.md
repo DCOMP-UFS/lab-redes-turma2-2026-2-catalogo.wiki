@@ -49,9 +49,7 @@ Para que nossa equipe instale a infraestrutura completa (Sala 201 — Prédio CT
 Antes de finalizar a aquisição dos equipamentos ou agendar a implantação física local, a coordenação pode testar todas as funcionalidades do **PsyTalk** através do nosso ambiente de demonstração hospedado na nuvem:
 
 * **Link de Acesso (Portal Público de Agendamento):** `http://<IP-PUBLICO-DA-EC2>`
-* **Link do Painel Administrativo (Gestor):** `http://<IP-PUBLICO-DA-EC2>/index.php/backend`
-* **Usuário Gestor:** `admin`
-* **Senha:** `Admin@PsyTalk2026` *(definida na instalação inicial)*
+
 
 ### Roteiro de Avaliação Rápida (3 minutos):
 1. **Agendamento como Usuário (Portal Público):** Acesse o link principal, escolha um serviço (ex.: *Acolhimento Psicológico* ou *Orientação de Pesquisa*), selecione um pesquisador, escolha uma data/horário livre no calendário e confirme a reserva.
