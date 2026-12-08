@@ -47,15 +47,15 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, sua empresa p
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem (AWS):
 
-* **Link de Acesso (Painel Web):** `http://[IP_PUBLICO_AWS]:8080`
-* **Servidor DNS para Testes de Terminal:** `[IP_PUBLICO_AWS]` (Porta `53` UDP/TCP)
+* **Link de Acesso (Painel Web):** `http://52.91.68.120:8080`
+* **Servidor DNS para Testes de Terminal:** `52.91.68.120` (Porta `53` UDP/TCP)
 * **Usuário:** `admin`
 * **Senha:** `Admin123`
 * **Vídeo Demonstrativo (Screencast):** [Assistir ao Tour Guiado no Google Drive](https://drive.google.com/file/d/134v_aVQ2Rp9IgHL8uspNMXKLfRG_ft8P/view?usp=drive_link)
 
 ### Roteiro de Avaliação Rápida (3 minutos):
 1. **Painel Principal:** Ao entrar, observe o resumo visual em tempo real do total de consultas DNS processadas, o percentual de rastreadores/ameaças bloqueados e o tempo médio de resposta em milissegundos.
-2. **Simulação Prática (Via Terminal ou Navegador):** No terminal do seu computador, execute `nslookup ufs.br [IP_PUBLICO_AWS]` (acesso permitido) e `nslookup doubleclick.net [IP_PUBLICO_AWS]` (bloqueado com retorno `0.0.0.0`), depois clique no menu **Registro de consultas** para visualizar ambos os eventos registrados ao vivo.
+2. **Simulação Prática (Via Terminal ou Navegador):** No terminal do seu computador, execute `nslookup ufs.br 52.91.68.120` (acesso permitido) e `nslookup doubleclick.net 52.91.68.120` (bloqueado com retorno `0.0.0.0`), depois clique no menu **Registro de consultas** para visualizar ambos os eventos registrados ao vivo.
 3. **Gestão de Regras e Listas:** Acesse o menu **Filtros > Listas de bloqueio DNS** e **Regras de filtragem personalizadas** para ver como o gestor ativa listas de proteção ou cria exceções imediatas para sites corporativos.
 
 *(Nota: Este ambiente de demonstração na nuvem roda em laboratório temporário de homologação para testes ao vivo durante a apresentação).*
