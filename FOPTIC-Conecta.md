@@ -81,9 +81,6 @@ Senha | Ar896422?
 </ol>
 <h3>Como o ambiente de demonstração é disponibilizado</h3>
 <p>O ambiente de teste roda em uma instância EC2 da AWS. Depois da criação da instância, instalamos o sistema operacional e configuramos os serviços necessários, usando Docker e Docker Compose, conforme o <a href="https://github.com/DCOMP-UFS/lab-redes-turma2-2026-2-repo-arielsnts/blob/main/iac/README.md">procedimento do projeto</a>. Depois que os serviços iniciam, o acesso é feito pelo endereço IP público da instância, em um navegador web, o que permite validar o funcionamento antes da implantação local.</p>
-<hr></body></html>## 4. Acesso à Versão de Demonstração na Nuvem (Test Drive)
-
-Antes da implantação definitiva no laboratório, disponibilizamos um ambiente temporário de demonstração hospedado na nuvem AWS, para que você teste a plataforma e conheça suas principais funcionalidades. Ele é usado exclusivamente para validação e demonstração: a implantação definitiva do FOPTIC Conecta será feita localmente, na infraestrutura física do laboratório.
 
 
 ---
