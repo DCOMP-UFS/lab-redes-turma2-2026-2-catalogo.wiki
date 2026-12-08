@@ -4,7 +4,6 @@
 > **Categoria do Serviço:** Gestão de Documentos e Acervos Digitais  
 > **Modelo de Implantação:** Instalação Local (na infraestrutura do cliente) realizada pela nossa equipe
 
-
 ## 1. O que é e para que serve?
 
 O AcervoUno é uma solução de gestão de documentos digitais desenvolvida para centralizar, organizar e facilitar o acesso aos materiais produzidos e utilizados pelo **PLENA — Grupo de Pesquisa em Leitura, Escrita e Narrativa: Cultura, Mediação, Apresentação Gráfica, Editoração, Manifestações**.
@@ -65,6 +64,8 @@ O ambiente permite conhecer a plataforma e avaliar como ela pode auxiliar na org
 2. **Armazenamento de Documentos:** Acesse a área de documentos e experimente adicionar um arquivo de teste, observando como ele é incorporado ao ambiente.
 3. **Organização do Acervo:** Explore os recursos de organização e identificação dos documentos por informações descritivas e etiquetas.
 4. **Pesquisa e Recuperação:** Utilize os recursos de busca para localizar documentos armazenados e observar como a plataforma possui acompanhamento de versões do arquivo, assim como notas e comentários.
+
+- Veja o vídeo de demonstração: https://drive.google.com/file/d/1YEc0BIz8-9-Rxac4jk8r21Sk1rmYi2S7/view?usp=drive_link
 
 **Nota:** Este ambiente é destinado exclusivamente à demonstração e avaliação da solução, portanto, possui apenas documentos fictícios ou materiais sem informações confidenciais. O acesso depende da disponibilidade da instância de demonstração na nuvem, que poderá ser desligada fora dos períodos de apresentação e avaliação. O endereço de acesso poderá mudar caso a configuração de rede da instância seja alterada.
 
