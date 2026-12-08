@@ -51,7 +51,7 @@ Para que nossa equipe realize a implantação e o serviço opere adequadamente, 
 
 ## 4. Acesso à Versão de Demonstração na Nuvem (Test Drive)
 
-Antes da implantação definitiva no laboratório, será disponibilizado um ambiente temporário de demonstração hospedado na nuvem AWS, permitindo testar o funcionamento da plataforma e conhecer suas principais funcionalidades. O acesso será disponibilizado por nós por meio de um link para web ou por meio da implantação em uma instância da AWS, descrita em `iac/README.md`.
+Antes da implantação definitiva no laboratório, será disponibilizado um ambiente temporário de demonstração hospedado na nuvem AWS, permitindo testar o funcionamento da plataforma e conhecer suas principais funcionalidades. O acesso será disponibilizado por nós por meio de um link para web ou por meio da implantação em uma instância da AWS, descrita [neste documento](https://github.com/DCOMP-UFS/lab-redes-turma2-2026-2-repo-arielsnts/blob/main/iac/README.md).
 
 Esse ambiente será utilizado exclusivamente para validação e demonstração do serviço. A implantação definitiva do FOPTIC Conecta será realizada localmente, na infraestrutura física do laboratório.
 
@@ -65,7 +65,7 @@ Esse ambiente será utilizado exclusivamente para validação e demonstração d
 
 **Como o ambiente de demonstração será disponibilizado:**
 
-O ambiente de teste será configurado em uma instância EC2 da AWS. Após a criação da instância, será instalado o sistema operacional e configurados os serviços necessários para executar a plataforma. A implantação será realizada utilizando Docker e Docker Compose, conforme o procedimento descrito no arquivo `iac/README.md` do projeto.
+O ambiente de teste será configurado em uma instância EC2 da AWS. Após a criação da instância, será instalado o sistema operacional e configurados os serviços necessários para executar a plataforma. A implantação será realizada utilizando Docker e Docker Compose, conforme o procedimento descrito no arquivo [neste documento](https://github.com/DCOMP-UFS/lab-redes-turma2-2026-2-repo-arielsnts/blob/main/iac/README.md) do projeto.
 
 Após a instalação e inicialização dos serviços, o acesso à demonstração será realizado por meio do endereço IP público da instância EC2, utilizando um navegador web. Esse ambiente permitirá validar o funcionamento da plataforma antes da implantação local no laboratório.
 
