@@ -47,7 +47,7 @@ Para que os usuários utilizem o serviço com fluidez no laboratório, a institu
 
 Antes de adquirir os equipamentos ou agendar a implantação completa, você pode testar todas as funcionalidades do **Pinoted** através do nosso portal e ambiente de demonstração na nuvem:
 
-* **Portal / Landing Page:** [https://dcomp-ufs.github.io/lab-redes-turma2-2026-2-repo-Eduardo1Monteiro/](https://dcomp-ufs.github.io/lab-redes-turma2-2026-2-repo-Eduardo1Monteiro/)
+* **Portal / Landing Page:** [https://eduardo1monteiro.github.io/pinoted/](https://eduardo1monteiro.github.io/pinoted/)
 * **Link de Acesso Direto (Nuvem):** [http://54.237.219.54/](http://54.237.219.54/)
 * **Usuário e Senha:** **Não são necessários.** Ao abrir o link da aplicação, uma sessão individual é criada automaticamente para o seu navegador.
 
@@ -58,9 +58,9 @@ Antes de adquirir os equipamentos ou agendar a implantação completa, você pod
 4. **Exportação:** Clique em **Download PDF** para baixar o documento final ou retorne à lista de projetos e clique em **Download .zip file** para salvar todos os arquivos-fonte.
 
 ### Vídeos de Demonstração Rápida
-* [1. Criar um projeto e compilar o primeiro PDF](https://dcomp-ufs.github.io/lab-redes-turma2-2026-2-repo-Eduardo1Monteiro/videos/01-criar-e-compilar.webm)
-* [2. Editar o mesmo documento em colaboração](https://dcomp-ufs.github.io/lab-redes-turma2-2026-2-repo-Eduardo1Monteiro/videos/02-colaborar.webm)
-* [3. Baixar o PDF e os arquivos-fonte](https://dcomp-ufs.github.io/lab-redes-turma2-2026-2-repo-Eduardo1Monteiro/videos/03-exportar.webm)
+* [1. Criar um projeto e compilar o primeiro PDF](https://eduardo1monteiro.github.io/pinoted/videos/01-criar-e-compilar.webm)
+* [2. Editar o mesmo documento em colaboração](https://eduardo1monteiro.github.io/pinoted/videos/02-colaborar.webm)
+* [3. Baixar o PDF e os arquivos-fonte](https://eduardo1monteiro.github.io/pinoted/videos/03-exportar.webm)
 
 *(Nota: Este ambiente na nuvem destina-se a demonstração e avaliação da plataforma com documentos fictícios).*
 
