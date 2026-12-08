@@ -12,7 +12,7 @@ A plataforma está hospedada em uma instância Amazon EC2, utilizando Ubuntu Ser
 
 O acesso é realizado por meio de um navegador web, mediante autenticação individual.
 
-**Serviço eLabFTW:** http://98.93.222.204/
+**Serviço eLabFTW:** http://44.213.45.250
 
 ## 3. Funcionalidades
 
