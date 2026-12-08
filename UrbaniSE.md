@@ -67,7 +67,7 @@ O urbaniSE foi implantado na **AWS EC2**, utilizando Ubuntu Server, Docker e Cad
 2. Visualizar o mapa e os pontos cadastrados.
 3. Explorar as categorias disponíveis.
 4. Selecionar um ponto para consultar suas informações.
-5. Cadastrar novos pontos geográficos com localização, categoria e descrição.
+5. Para cadastrar um ponto, abra o Google Maps, encontre o local desejado e copie o link completo da localização. No urbaniSE, escolha a opção de adicionar um ponto, cole o link no campo de localização, selecione uma categoria, adicione uma descrição e salve.
 
 ## 5. Suporte e implantação
 
