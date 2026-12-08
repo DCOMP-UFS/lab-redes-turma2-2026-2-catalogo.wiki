@@ -52,7 +52,7 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, sua institui�
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso (Nuvem):** `http://[IP-da-demonstração]/`
+* **Link de Acesso (Nuvem):** `http://35.175.31.108/`
 * **Usuário:** `demo`
 * **Senha:** `[senha do usuário demo]`
 
