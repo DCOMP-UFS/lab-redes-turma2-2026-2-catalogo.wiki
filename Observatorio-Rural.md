@@ -89,6 +89,8 @@ Os tutoriais em vídeo demonstrando o funcionamento prático da plataforma estã
 * **Vídeo - Visão Geral e Navegação Pública no Mapa Web GIS:** [Assistir ao vídeo no Google Drive](https://drive.google.com/file/d/13zPrmfqJlq2CtXYQKSXGCo8dj99tJ8ov/view?usp=drivesdk)
   * *Conteúdo:* Acesso ao portal via navegador, ativação de camadas temáticas de Sergipe, zoom, filtros e consulta de atributos espaciais.
 
+--- 
+
 ## 6. Suporte e implementação
 
 * Empresa Responsável: Karol Sthefanny da Cruz Menezes
