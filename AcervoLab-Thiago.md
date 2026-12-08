@@ -47,7 +47,7 @@ Para que nossa equipe instale o sistema e ele opere com estabilidade para dezena
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso (Nuvem):** `http://SEU_IP_AWS`
+* **Link de Acesso (Nuvem):** `52.207.141.247`
 * **Usuário:** `gestor@neurotech.lab`
 * **Senha:** `Neuro2026`
 
