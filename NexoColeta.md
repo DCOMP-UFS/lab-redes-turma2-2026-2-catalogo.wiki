@@ -11,9 +11,9 @@
 O **NexoColeta** é uma solução digital instalada diretamente dentro da rede interna da sua instituição para ajudar gestores e coordenadores de pesquisa a **conduzir estudos populacionais, acompanhar participantes em tempo real e centralizar registros com sigilo absoluto**, sem depender de servidores externos na internet.
 
 **Principais benefícios para a organização:**
-* **Soberania e Privacidade Total (LGPD):** Todos os formulários, respostas de pacientes e relatórios estatísticos ficam armazenados fisicamente dentro da sala de pesquisa da instituição, eliminando riscos de vazamento em nuvens de terceiros.
-* **Operação Contínua Sem Quedas:** Mesmo que o link de internet externa da instituição oscile ou fique indisponível, os pesquisadores continuam acessando o painel, tabulando dados e sincronizando dispositivos móveis na rede interna sem interrupção.
-* **Agilidade na Análise e Decisão:** Os dados coletados em campo ou nas estações da sala são organizados automaticamente em painéis visuais prontos para exportação e tomada de decisão científica.
+- **Soberania e Privacidade Total (LGPD):** Todos os formulários, respostas de pacientes e relatórios estatísticos ficam armazenados fisicamente dentro da sala de pesquisa da instituição, eliminando riscos de vazamento em nuvens de terceiros.
+- **Operação Contínua Sem Quedas:** Mesmo que o link de internet externa da instituição oscile ou fique indisponível, os pesquisadores continuam acessando o painel, tabulando dados e sincronizando dispositivos móveis na rede interna sem interrupção.
+- **Agilidade na Análise e Decisão:** Os dados coletados em campo ou nas estações da sala são organizados automaticamente em painéis visuais prontos para exportação e tomada de decisão científica.
 
 ---
 
@@ -48,10 +48,10 @@ Para que nossa equipe instale o sistema e ele opere com estabilidade para até 2
 
 Antes da implantação definitiva, os gestores podem validar o funcionamento da plataforma através do nosso ambiente de demonstração:
 
-* **Link de Acesso (Ambiente de Teste / Local):** `http://100.57.136.238`
-* **Acesso à tela de login:** `http://100.57.136.238/?admin`
-* **Usuário Gestor:** `admin`
-* **Senha:** `admin12345678`
+- **Link de Acesso (Ambiente de Teste / Local):** `http://100.57.136.238`
+- **Acesso à tela de login:** `http://100.57.136.238/?admin`
+- **Usuário Gestor:** `admin`
+- **Senha:** `admin12345678`
 
 ### Roteiro de Avaliação Rápida (3 minutos):
 1. **Painel de Estudos:** Ao entrar, visualize a lista de projetos de pesquisa ativos, o total de participantes cadastrados e a taxa de respostas recebidas no dia.
@@ -68,6 +68,6 @@ Para facilitar a capacitação contínua da equipe de pesquisa sem interromper a
 
 ## 5. Suporte e Implantação
 
-* **Empresa Responsável:** NexoColeta
-* **Consultor Técnico:** Fernanda Silva Farias
-* **Prazo de Instalação Local:** 1 a 2 dias úteis após a entrega dos equipamentos na sala de pesquisa.
+- **Empresa Responsável:** NexoColeta
+- **Consultor Técnico:** Fernanda Silva Farias
+- **Prazo de Instalação Local:** 1 a 2 dias úteis após a entrega dos equipamentos na sala de pesquisa.
