@@ -5,7 +5,7 @@
 > **Links de Acesso Rápido (Ambiente em Produção):**
 > - **Portal de Apresentação (Landing Page):** [http://3.228.242.200:8080](http://3.228.242.200:8080)
 > - **Plataforma Web GIS (Tela de Login):** [http://3.228.242.200/login](http://3.228.242.200/login)
-> - Login: pesquisador | pesq@123
+> - Login: admin | Rural@123
 
 ---
 
