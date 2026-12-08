@@ -85,38 +85,6 @@ Senha | Ar896422?
 
 Antes da implantação definitiva no laboratório, disponibilizamos um ambiente temporário de demonstração hospedado na nuvem AWS, para que você teste a plataforma e conheça suas principais funcionalidades. Ele é usado exclusivamente para validação e demonstração: a implantação definitiva do FOPTIC Conecta será feita localmente, na infraestrutura física do laboratório.
 
-### Dados de acesso
-
-| Item | Informação |
-| :--- | :--- |
-| **Endereço (nuvem)** | http://54.234.253.105:3000 |
-| **E-mail** | ariel520@academico.ufs.br |
-| **Senha** | Ar896422? |
-
-> O ambiente usa apenas dados fictícios. Não insira informações pessoais ou sigilosas.
-
-### Se o acesso for bloqueado pela rede (ex.: rede da universidade)
-
-Algumas redes institucionais bloqueiam endereços de IP direto e portas não padrão, e o navegador exibe a mensagem *"Application Blocked"*. Nesse caso, o ambiente continua funcionando e o acesso é liberado com a extensão **Browsec**, que encaminha o tráfego do navegador por um servidor externo:
-
-1. **Instale a extensão** Browsec na loja do seu navegador (Chrome, Edge ou Firefox) e, se pedir, conclua o cadastro básico.
-2. **Ative o Browsec:** clique no ícone da extensão na barra do navegador, escolha um país de servidor e ligue a proteção.
-3. **Abra o endereço** da demonstração em uma aba nova (ou atualize a página com Ctrl+F5) e entre com o e-mail e a senha acima.
-4. **Desative o Browsec** ao terminar, para voltar à navegação normal.
-
-Alternativas, se a extensão não estiver disponível: acessar por outra rede (por exemplo, o roteador de internet do celular) ou assistir ao [[tutorial em vídeo](https://drive.google.com/file/d/18864yMlAW7Twgx7Qd7N2Gao0rZlcK43L/view?usp=sharing)](https://drive.google.com/file/d/18864yMlAW7Twgx7Qd7N2Gao0rZlcK43L/view?usp=sharing), que mostra o sistema em funcionamento.
-
-### Roteiro de Avaliação Rápida (3 minutos)
-
-Antes, assista ao [[tutorial em vídeo](https://drive.google.com/file/d/18864yMlAW7Twgx7Qd7N2Gao0rZlcK43L/view?usp=sharing)](https://drive.google.com/file/d/18864yMlAW7Twgx7Qd7N2Gao0rZlcK43L/view?usp=sharing).
-
-1. **Painel Principal:** ao entrar, observe a lista de **Espaços** e as páginas recentes, que mostram como o conhecimento do grupo está organizado.
-2. **Organização de Documentos:** crie uma **Nova página**, escreva um título e um texto (use `/` para inserir títulos, listas e tabelas) e organize-a dentro de um espaço.
-3. **Colaboração:** abra a mesma página em duas janelas para ver a edição em tempo real, deixe um comentário e use **Compartilhar** para gerar um link de leitura.
-
-### Como o ambiente de demonstração é disponibilizado
-
-O ambiente de teste roda em uma instância EC2 da AWS. Depois da criação da instância, instalamos o sistema operacional e configuramos os serviços necessários, usando Docker e Docker Compose, conforme o [[procedimento do projeto](https://github.com/DCOMP-UFS/lab-redes-turma2-2026-2-repo-arielsnts/blob/main/iac/README.md)](https://github.com/DCOMP-UFS/lab-redes-turma2-2026-2-repo-arielsnts/blob/main/iac/README.md). Depois que os serviços iniciam, o acesso é feito pelo endereço IP público da instância, em um navegador web, o que permite validar o funcionamento antes da implantação local.
 
 ---
 ## 5. Suporte e Implantação
