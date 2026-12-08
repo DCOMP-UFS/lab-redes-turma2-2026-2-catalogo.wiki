@@ -129,7 +129,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 | :--- | :--- | :---: | :---: |
 | **UrbaniSE** | *(ANDRE CONCEICAO DA SILVA FILHO)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./UrbaniSE) |
 | **TerraDrop** | *(ARTHUR SOARES SANTANA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./TerraDrop) |
-| **Produto1** | *(CAIO ALOISIO ANDRADE SILVA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Produto1) |
+| **Sturi** | *(CAIO ALOISIO ANDRADE SILVA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Produto1) |
 | **NexoColeta** | *(FERNANDA SILVA FARIAS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./NexoColeta) |
 | **FundamentoDados** | *(IASMIN VICTÓRIA TEIXEIRA BARRETO)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./FundamentoDados) |
 | **Produto3** | *(IURI MAURICIO MAIA PEREIRA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Produto3) |
