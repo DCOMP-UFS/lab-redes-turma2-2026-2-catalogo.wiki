@@ -70,14 +70,25 @@ Para o cenário proposto, considera-se que a instituição já dispõe de 94 est
 Valores de referência da documentação orçamentária do projeto, com câmbio hipotético de R$ 5,50/US$. O orçamento permanece parcial: há materiais e serviços com quantidades ou preços pendentes de validação. A estimativa de nuvem não inclui eventuais impostos, tráfego excedente ou serviços adicionais. Não constitui proposta comercial definitiva nem compromisso de preço.
 
 ---
-
 ## 4. Acesso à Versão de Demonstração na Nuvem (Test Drive)
 
-O ambiente de demonstração acadêmico do Patrivium utiliza uma instância AWS EC2 e permite conhecer o portal de consulta pública e, mediante autorização, a área de catalogação.
+O ambiente de demonstração acadêmico do Patrivium utiliza uma instância AWS EC2 e disponibiliza dois ambientes de acesso: o portal público, destinado aos visitantes interessados em consultar os registros disponíveis, e a área administrativa (*backend*), destinada aos integrantes e colaboradores do projeto, onde é possível realizar o login e acessar as funcionalidades de gerenciamento e catalogação.
 
-- **Link de acesso (nuvem):** `https://3.219.127.40/` — inserir o endereço válido após iniciar a instância e verificar o acesso.
-- **Usuário:** não exigido para consultar registros disponibilizados publicamente. A área administrativa exige uma conta autorizada, fornecida separadamente pelo responsável técnico.
-- **Senha:** não se aplica à consulta pública. Credenciais administrativas não são publicadas na Wiki.
+### 4.1. Portal Público (Visitantes)
+
+- **Link de acesso:** https://3.219.127.40/
+- **Autenticação:** não é necessário realizar login.
+- **Finalidade:** permitir a consulta pública aos registros disponibilizados pelo Patrivium.
+
+### 4.2. Área Administrativa (Integrantes do Projeto)
+
+- **Link de acesso:** https://3.219.127.40/backend/
+- **Usuário de teste:** `Demo`
+- **Senha:** `1234567`
+- **Autenticação:** necessária para acessar as funcionalidades administrativas.
+- **Finalidade:** permitir que integrantes e colaboradores do projeto explorem as funcionalidades de gerenciamento, catalogação e administração do sistema.
+
+As credenciais informadas destinam-se exclusivamente à utilização do ambiente de demonstração acadêmico. Não devem ser utilizadas em ambiente de produção ou para operações com dados institucionais reais.
 
 A demonstração depende de a instância acadêmica estar ligada. O endereço público poderá mudar após a reinicialização, caso não haja endereço fixo configurado. O ambiente atual utiliza certificado autoassinado; por isso, recomenda-se a validação do endereço e do certificado junto ao responsável técnico antes do acesso. Para uso institucional em produção, deverá ser configurado um certificado confiável.
 
