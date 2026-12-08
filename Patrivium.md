@@ -75,7 +75,7 @@ Valores de referência da documentação orçamentária do projeto, com câmbio 
 
 O ambiente de demonstração acadêmico do Patrivium utiliza uma instância AWS EC2 e permite conhecer o portal de consulta pública e, mediante autorização, a área de catalogação.
 
-- **Link de acesso (nuvem):** `https://<IP_PUBLICO_ATUAL_DA_EC2>/` — inserir o endereço válido após iniciar a instância e verificar o acesso.
+- **Link de acesso (nuvem):** `https://3.219.127.40/` — inserir o endereço válido após iniciar a instância e verificar o acesso.
 - **Usuário:** não exigido para consultar registros disponibilizados publicamente. A área administrativa exige uma conta autorizada, fornecida separadamente pelo responsável técnico.
 - **Senha:** não se aplica à consulta pública. Credenciais administrativas não são publicadas na Wiki.
 
