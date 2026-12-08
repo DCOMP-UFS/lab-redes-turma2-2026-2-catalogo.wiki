@@ -55,7 +55,7 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão para os 46 com
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso (Nuvem):** https://ec2-54-208-28-76.compute-1.amazonaws.com/
+* **Link de Acesso (Nuvem):** https://ec2-184-73-160-136.compute-1.amazonaws.com/
 * **Usuário:** `demo`
 * **Senha:** `nextcloudufs12345_`
 
