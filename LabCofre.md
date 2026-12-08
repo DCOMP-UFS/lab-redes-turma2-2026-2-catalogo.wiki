@@ -66,7 +66,7 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode te
 2. **Simulação Prática:** Clique no botão **+** e envie um documento de exemplo, como um artigo em LaTeX. Clique nos três pontos ao lado dele, escolha **Compartilhar** e dê acesso a um colega. Edite o arquivo e abra o **histórico de versões** para ver cada alteração e restaurar uma versão anterior.
 3. **Biblioteca Compartilhada:** Abra a pasta **Bibliografia** para ver como os arquivos de referências do grupo (`.bib`) ficam disponíveis para todos os pesquisadores, e confirme em outro navegador ou no celular que o mesmo arquivo aparece atualizado.
 
-**Link de vídeos exemplo:** https://www.youtube.com/playlist?list=PLGpZIYbgq_os
+**Link de vídeos exemplo:** https://www.youtube.com/playlist?list=PLGpZIYbgq_os **(ATIVAR LEGENDA EM TODOS OS VÍDEOS)**
 
 *(Nota: Este ambiente na nuvem utiliza dados fictícios apenas para demonstração e pode ser apagado ou ficar temporariamente fora do ar. Não envie dados reais de pesquisa.)*
 
