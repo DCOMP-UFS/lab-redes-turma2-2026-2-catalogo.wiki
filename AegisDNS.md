@@ -47,7 +47,7 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, sua empresa p
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem (AWS):
 
-* **Link de Acesso (Painel Web):** `http://52.91.68.120:8080`
+* **Link de Acesso (Painel Web):** [http://52.91.68.120:8080](http://52.91.68.120:8080)
 * **Servidor DNS para Testes de Terminal:** `52.91.68.120` (Porta `53` UDP/TCP)
 * **Usuário:** `admin`
 * **Senha:** `Admin123`
