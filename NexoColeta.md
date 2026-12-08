@@ -1,4 +1,4 @@
-# 📘 Manual Executivo: NexoColeta Local - Implantação da plataforma de coleta de dados ESMira
+# 📘 Manual Executivo: NexoColeta - Implantação da plataforma de coleta de dados ESMira
 
 > **Empresa Fornecedora:** NexoColeta<br>
 > **Categoria do Serviço:** Gestão de Pesquisas em Coleta de Dados Longitudinal<br>
