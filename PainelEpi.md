@@ -47,7 +47,7 @@ A tabela considera a montagem do laboratório completo, com rede para 20 estaç�
 
 O ambiente de demonstração na **AWS** permite experimentar o painel com dados fictícios de municípios de Sergipe. O painel abre diretamente no navegador.
 
-- **Demonstração na AWS** — [Abrir o PainelEpi](https://184.198.222.235/)
+- **Demonstração na AWS** — [Abrir o PainelEpi](https://18.232.215.121/)
 - **Portal de apresentação e treinamento** — [Conhecer o PainelEpi](https://painelepi.vercel.app/)
 - **Usuário e senha** — Dispensados para o acesso direto à demonstração.
 
