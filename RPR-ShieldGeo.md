@@ -49,7 +49,7 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode av
 
 - 🌐 **Página de Apresentação do Produto:** `http://54.197.96.47` 
 - 🖥️ **Console Administrativo Monitorado:** `http://3.80.93.71:8080/admin`
-- 💻 **Terminal de Demonstração (Simulação de Acesso):** `ssh -p 2222 admin@3.80.93.71`
+- 💻 **Terminal de Demonstração (Simulação de Acesso):** `ssh -p 2222 admin@54.197.96.47` (IP ATUAL)
 - 👤 **Usuário de Teste:** `admin`
 - 🔑 **Senha de Teste:** Qualquer senha de demonstração *(ex.: `1234`)*
 
