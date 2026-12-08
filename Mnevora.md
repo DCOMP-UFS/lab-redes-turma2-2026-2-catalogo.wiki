@@ -65,7 +65,7 @@ A solução não prevê mensalidades de licenciamento, sendo os investimentos de
 
 ## 4. Acesso à Versão de Demonstração na Nuvem (Test Drive)
 
-- **Link de Acesso (Nuvem):** [mnevora.duckdns.org](https://mnevora.duckdns.org)
+- **Link de Acesso (Nuvem):** [mnevora.duckdns.org](https://mnevora.duckdns.org) IP: 52.201.203.127
 - **Usuário:** `visitante`
 - **Senha:** `visitante123`
 
