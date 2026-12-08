@@ -48,6 +48,7 @@ Para que nossa equipe instale o sistema e ele opere com estabilidade para até 2
 
 Antes da implantação definitiva, os gestores podem validar o funcionamento da plataforma através do nosso ambiente de demonstração:
 
+- **IP Público:** 100.57.136.238
 - **Link de Acesso (Ambiente de Teste / Local):** `http://100.57.136.238`
 - **Acesso à tela de login:** `http://100.57.136.238/?admin`
 - **Usuário Gestor:** `admin`
