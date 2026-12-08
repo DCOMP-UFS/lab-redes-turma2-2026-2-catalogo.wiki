@@ -59,6 +59,10 @@ Esse ambiente será utilizado exclusivamente para validação e demonstração d
 
 - Antes, verifique o [tutorial em vídeo](https://drive.google.com/file/d/18864yMlAW7Twgx7Qd7N2Gao0rZlcK43L/view?usp=sharing)
 
+- Link para teste de Avaliação: http://54.234.253.105:3000
+- email: ariel520@academico.ufs.br
+- senha: Ar896422? 
+
 1. **Painel Principal:** Acesse o ambiente pelo endereço disponibilizado e observe a interface inicial da plataforma, conhecendo a organização dos espaços e documentos.
 2. **Organização de Documentos:** Explore a criação e organização de páginas, observando como os materiais e registros podem ser estruturados para facilitar o acesso.
 3. **Colaboração:** Conheça os recursos de edição e compartilhamento de documentos, verificando como os integrantes podem colaborar na produção e organização do conhecimento.
