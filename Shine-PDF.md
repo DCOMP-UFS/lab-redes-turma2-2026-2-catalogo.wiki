@@ -47,7 +47,7 @@ Para que nossa equipe instale o sistema e ele opere com fluidez mesmo no tratame
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso:** `[http://alb-stirling-pdf-1285200533.us-east-1.elb.amazonaws.com/]`
+* **Link de Acesso:** `[http://alb-stirling-pdf-1285200533.us-east-1.elb.amazonaws.com/]` IP Público: `[98.90.199.254]`
 * **Usuário:** `admin`
 * **Senha:** `admin123`
 
