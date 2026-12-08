@@ -1,5 +1,3 @@
-# Manual Executivo: Sturi
-
 Solução local de governança e automação de dados para o LABES (DCOMP / Departamento de Estatística — UFS Campus Lagarto, Sala 201 do Prédio CT-12, 72,63 m²).
 
 - **Consultoria:** CAAS
@@ -71,6 +69,12 @@ Antes da compra física, dá para testar o painel no ambiente de demonstração 
 1. Ao logar, localize a DAG `probabilidade_diagnostico_labes` na tela inicial.
 2. Clique nela e aperte **Trigger DAG** para rodar as 3 etapas (`1_carregar_pacientes_do_csv` -> `2_calcular_probabilidades` -> `3_salvar_no_banco`) sobre os 2.000 prontuários.
 3. Abra os **Logs** da etapa `2_calcular_probabilidades` para conferir os resultados: **41,6%** de diagnóstico positivo e **18,9%** de probabilidade de internação.
+
+Videos tutorial:
+
+- [Como entrar](https://drive.google.com/file/d/1WWUwK18u4tSgFVi-PDBbvus9cQdMy13V/view?usp=drive_link).
+- [Como rodar a pipeline](https://drive.google.com/file/d/1tBQC0D955gOfeE23vk2iD2wibH4DFg1y/view?usp=drive_link).
+- [Como ver os resultados](https://drive.google.com/file/d/1hl_42jbsRmrAQFxLeA6XPF4cPKWeXrxN/view?usp=drive_link).
 
 ## 5. Implantação e suporte
 
