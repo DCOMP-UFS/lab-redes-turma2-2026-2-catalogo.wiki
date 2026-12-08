@@ -79,7 +79,7 @@ para executar a aplicação.
 
 O ambiente implantado pode ser acessado pelo navegador:
 
--   **Link de acesso:** http://IP_PUBLICO_DA_INSTANCIA:5230
+-   **Link de acesso:** http://34.205.25.76:5230
 
 O endereço utiliza o IPv4 público da instância EC2. Caso esse endereço
 seja alterado pela AWS, será necessário atualizar o link.
@@ -152,10 +152,16 @@ Verificar se o contêiner está em execução:
 
 Após a inicialização, acessar pelo navegador:
 
-    http://IP_PUBLICO_DA_INSTANCIA:5230
+    http://34.205.25.76:5230
 
 Substituir `IP_PUBLICO_DA_INSTANCIA` pelo IPv4 público apresentado no
 console da AWS.
+
+Credenciais para teste:
+
+Usuário: ADMUFS
+
+Senha: Teste2026
 
 Com isso, a aplicação estará disponível para utilização.
 
