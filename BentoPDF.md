@@ -27,6 +27,16 @@ Os vídeos estão integrados à landing page e também estão armazenados no Goo
 
 Os arquivos de vídeo não estão armazenados diretamente no repositório GitHub devido às limitações de tamanho para upload pela interface web da plataforma.
 
+## 4. Roteiro de Avaliação Rápida (3 minutos)
+
+- **Painel Principal:** Acesse o BentoPDF e observe as ferramentas disponíveis para edição, conversão e organização de arquivos PDF.
+- **Mesclar arquivos PDF:** Utilize a ferramenta de mesclagem para selecionar dois ou mais arquivos PDF e reuni-los em um único documento.
+- **Converter JPG em PDF:** Selecione imagens no formato JPG e utilize a ferramenta de conversão para gerar um arquivo PDF.
+- **Excluir páginas:** Abra um documento PDF, selecione as páginas desejadas e utilize a ferramenta de exclusão para removê-las.
+
+**Objetivo do teste:** Verificar a facilidade de utilização, o funcionamento das ferramentas e a eficiência do BentoPDF na manipulação de documentos PDF.
+
+
 ## 4. Estrutura de arquivos
 
 ```text
