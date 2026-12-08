@@ -1,6 +1,10 @@
 # Manual executivo: Observatório Rural
 
 > **Nota de Publicação:** Este manual espelha integralmente a página de catálogo da solução para gestores e pesquisadores do Laboratório CT12, disponibilizada diretamente neste repositório para consulta e avaliação.
+>
+> **Links de Acesso Rápido (Ambiente em Produção):**
+> - **Portal de Apresentação (Landing Page):** [http://3.228.242.200:8080](http://3.228.242.200:8080)
+> - **Plataforma Web GIS (Tela de Login):** [http://3.228.242.200/login](http://3.228.242.200/login)
 
 ---
 
@@ -64,20 +68,21 @@ Estimativa orçamentária baseada em equipamentos de padrão corporativo (especi
 
 ## 4. Manual de Primeiros Passos (Acesso e Operação)
 
-### 4.1 Acesso Público (Consulta de Mapas e Dados)
+### 4.1 Fluxo de Entrada e Consulta de Mapas
 1. Conecte o computador a qualquer ponto de rede cabeado do Laboratório CT12 (`PT-01` a `PT-48`) ou à rede institucional.
-2. Abra o navegador web e acesse o endereço da aplicação:
-  - **Ambiente em Nuvem (AWS):** `http://3.228.242.200`
-  - **Ambiente Local (Rede Interna CT12):** `http://10.10.20.10`
-3. Na tela inicial do portal, clique sobre o **Mapa Web Principal** do Observatório Rural.
-4. Utilize o painel lateral esquerdo (**Camadas**) para ativar ou sobrepor os limites municipais de Sergipe e os indicadores temáticos da solução.
-5. Clique sobre qualquer município ou ponto mapeado para abrir a janela de atributos e consultar os dados tabulares associados.
+2. Abra o navegador web e acesse o **Portal de Apresentação (Landing Page)** da solução:
+   - **Ambiente em Nuvem (AWS):** [http://3.228.242.200:8080](http://3.228.242.200:8080)
+   - **Ambiente Local (Rede Interna CT12):** `http://10.10.20.10`
+3. Na Landing Page, consulte o guia rápido de operação e clique no botão **Acessar Mapa Interativo** para ser redirecionado à tela de autenticação da plataforma ([http://3.228.242.200/login](http://3.228.242.200/login)).
+4. Após autenticar-se, selecione o **Mapa Web Principal** do Observatório Rural.
+5. Utilize o painel lateral esquerdo (**Camadas**) para ativar ou sobrepor os limites municipais de Sergipe e os indicadores temáticos da solução.
+6. Clique sobre qualquer município ou ponto mapeado para abrir a janela de atributos e consultar os dados tabulares associados.
 
 ### 4.2 Acesso Administrativo (Publicação e Gestão de Camadas)
-1. Na barra superior direita do portal Web GIS, clique em **Entrar**.
+1. Acesse diretamente [http://3.228.242.200/login](http://3.228.242.200/login) (ou clique em **Acessar Mapa Interativo** na Landing Page).
 2. Informe as credenciais administrativas do projeto:
-  - **Usuário:** `administrator`
-  - **Senha:** *(fornecida na documentação de implantação / ambiente de testes)*
+   - **Usuário:** `administrator`
+   - **Senha:** *(fornecida na documentação de implantação / ambiente de testes)*
 3. Acesse o **Painel de Controle** para criar novos grupos de recursos, importar arquivos geoespaciais (`Shapefile`, `GeoJSON`, `GeoTIFF`) e configurar estilos visuais (`QML`).
 
 ---
@@ -86,12 +91,12 @@ Estimativa orçamentária baseada em equipamentos de padrão corporativo (especi
 
 Os tutoriais em vídeo demonstrando o funcionamento prático da plataforma estão disponíveis nos links abaixo:
 
-* **Vídeo - Visão Geral e Navegação Pública no Mapa Web GIS:** [Assistir ao vídeo no Google Drive](https://drive.google.com/file/d/13zPrmfqJlq2CtXYQKSXGCo8dj99tJ8ov/view?usp=drivesdk)
-  * *Conteúdo:* Acesso ao portal via navegador, ativação de camadas temáticas de Sergipe, zoom, filtros e consulta de atributos espaciais.
+- **Vídeo - Visão Geral e Navegação Pública no Mapa Web GIS:** [Assistir ao vídeo no Google Drive](https://drive.google.com/file/d/13zPrmfqJlq2CtXYQKSXGCo8dj99tJ8ov/view?usp=drivesdk)
+  - *Conteúdo:* Acesso ao portal via navegador, ativação de camadas temáticas de Sergipe, zoom, filtros e consulta de atributos espaciais.
 
 --- 
 
 ## 6. Suporte e implementação
 
-* Empresa Responsável: Karol Sthefanny da Cruz Menezes
-* Consultor Técnico: Karol Sthefanny da Cruz Menezes
+- Empresa Responsável: Karol Sthefanny da Cruz Menezes
+- Consultor Técnico: Karol Sthefanny da Cruz Menezes
