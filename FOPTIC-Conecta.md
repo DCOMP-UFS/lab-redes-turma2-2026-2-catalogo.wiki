@@ -65,7 +65,7 @@ Esse ambiente será utilizado exclusivamente para validação e demonstração d
 
 **Como o ambiente de demonstração será disponibilizado:**
 
-O ambiente de teste será configurado em uma instância EC2 da AWS. Após a criação da instância, será instalado o sistema operacional e configurados os serviços necessários para executar a plataforma. A implantação será realizada utilizando Docker e Docker Compose, conforme o procedimento descrito no arquivo [neste documento](https://github.com/DCOMP-UFS/lab-redes-turma2-2026-2-repo-arielsnts/blob/main/iac/README.md) do projeto.
+O ambiente de teste será configurado em uma instância EC2 da AWS. Após a criação da instância, será instalado o sistema operacional e configurados os serviços necessários para executar a plataforma. A implantação será realizada utilizando Docker e Docker Compose, conforme o procedimento descrito [neste documento](https://github.com/DCOMP-UFS/lab-redes-turma2-2026-2-repo-arielsnts/blob/main/iac/README.md) do projeto.
 
 Após a instalação e inicialização dos serviços, o acesso à demonstração será realizado por meio do endereço IP público da instância EC2, utilizando um navegador web. Esse ambiente permitirá validar o funcionamento da plataforma antes da implantação local no laboratório.
 
