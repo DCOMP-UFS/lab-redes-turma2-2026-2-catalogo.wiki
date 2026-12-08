@@ -79,9 +79,6 @@ Antes da contratação e da aquisição do servidor, a organização pode avalia
 - **Link de acesso:** https://54-147-123-195.sslip.io/login?next=%2F
 - **Usuário de demonstração:** [Admin]
 - **Senha de demonstração:** [Admin123]
-- **Tipo de ambiente:** demonstração independente da instalação local de produção
-
-> **Segurança:** não publicar senhas reais ou documentos pessoais no repositório GitHub ou na Wiki. Utilizar apenas livros de demonstração cuja distribuição seja autorizada.
 
 ### Roteiro de avaliação rápida (3 minutos)
 
