@@ -48,7 +48,7 @@ Para que os usuários utilizem o serviço com fluidez no laboratório, a institu
 Antes de adquirir os equipamentos ou agendar a implantação completa, você pode testar todas as funcionalidades do **Pinoted** através do nosso portal e ambiente de demonstração na nuvem:
 
 * **Portal / Landing Page:** [https://eduardo1monteiro.github.io/pinoted/](https://eduardo1monteiro.github.io/pinoted/)
-* **Link de Acesso Direto (Nuvem):** [http://54.237.219.54/](http://54.237.219.54/)
+* **Link de Acesso Direto (Nuvem):** [http://34.204.121.59/](http://34.204.121.59/)
 * **Usuário e Senha:** **Não são necessários.** Ao abrir o link da aplicação, uma sessão individual é criada automaticamente para o seu navegador.
 
 ### Roteiro de Avaliação Rápida (3 minutos):
