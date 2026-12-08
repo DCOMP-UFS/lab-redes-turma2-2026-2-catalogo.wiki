@@ -64,6 +64,7 @@ Antes da implantação definitiva, os gestores podem validar o funcionamento da 
 
 Para facilitar a capacitação contínua da equipe de pesquisa sem interromper a rotina do laboratório, disponibilizamos um tutorial curto de objetivo: [Acesse aqui o nosso tutorial](https://drive.google.com/file/d/1adjWPwh_S8aQyoFU9DQLlxqsvXbCD_T9/view?usp=sharing)
 
+Além disso, você pode consultar o nosso site para conhecer mais sobre o ESMira e aprender a utilizá-lo passo a passo: [Acesse aqui o nosso site](https://fernandasfarias.github.io/labdeRedes-site/)
 ---
 
 ## 5. Suporte e Implantação
