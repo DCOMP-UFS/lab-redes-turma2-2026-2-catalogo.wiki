@@ -56,7 +56,7 @@ O urbaniSE foi implantado na **AWS EC2**, utilizando Ubuntu Server, Docker e Cad
 
 ### Dados de acesso
 
-- **Site:** https://territoriosufs.duckdns.org
+- **Site:** http://54.83.250.172
 - **Usuário:** `aluno1`
 - **Senha:** `alunoufs`
 - **Protocolo:** HTTPS (porta 443)
