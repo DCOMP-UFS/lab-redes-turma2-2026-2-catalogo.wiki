@@ -68,9 +68,8 @@ Antes de adquirir os equipamentos locais ou agendar a implantação definitiva, 
 *(Nota: este ambiente de demonstração em nuvem utiliza um acervo cartográfico ilustrativo apenas para testes e pode ser pausado ou reiniciado periodicamente fora dos horários de apresentação.)*
 
 ### Treinamento Rápido e Primeiros Passos
-
-- [Manual de Primeiros Passos e Roteiros de Vídeos de Treinamento](treinamento.md)
-- [Página Comercial de Apresentação do TerraDrop](index.html)
+- [Página Comercial de Apresentação do TerraDrop (com vídeo demonstrativo)](https://arthursoaresn.github.io/lab-redes-turma2-2026-2-repo-ArthurSoaresN/)
+- [Manual de Primeiros Passos e Roteiros de Vídeos de Treinamento](https://github.com/ArthurSoaresN/lab-redes-turma2-2026-2-repo-ArthurSoaresN/blob/main/landing-page/treinamento.md)
 
 ---
 
