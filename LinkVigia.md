@@ -90,8 +90,8 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode te
 Pequenos tutoriais de até 2 minutos:
 
 1. **Como entrar no painel e entender a tela inicial:** [1](https://youtu.be/dYmUSlcbF3k)
-2. **Como consultar o histórico de medições:** [2](https://youtu.be/dYmUSlcbF3k)
-3. **Como ler os gráficos do painel:** [3](https://youtu.be/dYmUSlcbF3k)
+2. **Como consultar o histórico de medições:** [2](https://youtu.be/spfAmaGK920)
+3. **Como ler os gráficos do painel:** [3](https://youtu.be/cMPO5ivQwQ4)
 
 ---
 
