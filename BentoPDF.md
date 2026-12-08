@@ -10,8 +10,8 @@ A página reúne informações sobre a solução, orientações de uso e tutoria
 
 O manual está hospedado na mesma instância Amazon EC2 utilizada para a disponibilização do BentoPDF, por meio de um container Docker independente, utilizando o servidor web Nginx.
 
-- **Manual da solução:** [https://rafasp97.github.io/lab-redes-turma2-2026-2-repo-rafasp97/landing-page/](https://rafasp97.github.io/lab-redes-turma2-2026-2-repo-rafasp97/landing-page/)
-- **Serviço BentoPDF:** [http://100.54.148.39/](http://100.54.148.39/)
+- [Manual da solução](https://rafasp97.github.io/lab-redes-turma2-2026-2-repo-rafasp97/landing-page/)
+- [Serviço BentoPDF](http://100.54.148.39/)
 
 ## 3. Tutoriais em vídeo
 
