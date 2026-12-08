@@ -54,7 +54,7 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode te
 
 * **Link de Acesso (Nuvem):** `http://35.175.31.108/`
 * **Usuário:** `demo`
-* **Senha:** `[senha do usuário demo]`
+* **Senha:** `OqLNpDxuGq1w`
 
 
 ### Roteiro de Avaliação Rápida (3 minutos):
