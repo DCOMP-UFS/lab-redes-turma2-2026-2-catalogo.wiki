@@ -69,6 +69,10 @@ O urbaniSE foi implantado na **AWS EC2**, utilizando Ubuntu Server, Docker e Cad
 4. Selecionar um ponto para consultar suas informações.
 5. Para cadastrar um ponto, abra o Google Maps, encontre o local desejado e copie o link completo da localização. No urbaniSE, escolha a opção de adicionar um ponto, cole o link no campo de localização, selecione uma categoria, adicione uma descrição e salve.
 
+### Manual de utilização
+
+[📘 Acessar o tutorial interativo do urbaniSE](https://agent-6b18b6abfdc7e88e881--majestic-melba-776dc5.netlify.app/)
+
 ## 5. Suporte e implantação
 
 **Responsável técnico:** André Conceição da Silva Filho — Projeto de Redes de Computadores, UFS.
