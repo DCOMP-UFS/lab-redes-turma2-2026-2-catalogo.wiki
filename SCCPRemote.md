@@ -2,6 +2,8 @@
 
 **Projeto:** Laboratório CT12 (UFES) - Projeto de pesquisa *Petrologia Metamórfica e Evolução Crustal*
 **Versão do manual:** 1.0 | **Software:** Apache Guacamole 1.5.5 | **Responsável:** Gian Glauberty Santos Nascimento 
+
+#`https://98.93.229.193/#/`
 ---
 
 ## Sumário
@@ -130,7 +132,7 @@ Você precisa de: **usuário e senha** (fornecidos pelo administrador), um **nav
 
 > **Importante:** o QR code contém a chave secreta da sua conta. Nunca publique nem compartilhe a imagem.
 
-### 4.3 Entradas seguintes
+### 4.3 Entradas para os avaliadores (podem acessar aleatoriamente)
 |Usuário|Senha|
 |---|---|
 |avaliador1|Avaliador@2026#1|
