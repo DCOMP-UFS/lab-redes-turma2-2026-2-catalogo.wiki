@@ -52,7 +52,7 @@ Nobreak | Nobreak de 600VA a 1200VA | Recomendado | Protege o servidor local con
 <p>Antes de providenciar os equipamentos ou agendar a implantação local, você pode conhecer a navegação e os recursos da solução por meio do nosso ambiente de demonstração na nuvem:</p>
 <ul>
 <li>
-<p><strong>Link de Acesso (Nuvem):</strong> <code>https:/100.29.105.116</code></p>
+<p><strong>Link de Acesso (Nuvem):</strong> <code>http:/100.29.105.116</code></p>
 </li>
 <li>
 <p><strong>Usuário:</strong> <code>visitante@acervolab.com</code></p>
