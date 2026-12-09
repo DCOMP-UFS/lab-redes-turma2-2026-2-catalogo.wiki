@@ -56,7 +56,7 @@ O urbaniSE foi implantado na **AWS EC2**, utilizando Ubuntu Server, Docker e Cad
 
 ### Dados de acesso
 
-- **Site:** http://54.83.250.172
+- **Site:** http://100.24.132.6
 - **Usuário:** `aluno1`
 - **Senha:** `alunoufs`
 - **Protocolo:** HTTPS (porta 443)
