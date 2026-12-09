@@ -53,12 +53,6 @@ Para que nossa equipe realize a implantação e o serviço opere adequadamente, 
 <p>Antes da implantação definitiva no laboratório, disponibilizamos um ambiente temporário de demonstração hospedado na nuvem AWS, para que você teste a plataforma e conheça suas principais funcionalidades. Ele é usado exclusivamente para validação e demonstração: a implantação definitiva do FOPTIC Conecta será feita localmente, na infraestrutura física do laboratório.</p>
 <h3>Dados de acesso</h3>
 
-Item | Informação
--- | --
-Endereço (nuvem) | http://54.234.253.105:3000
-E-mail | ariel520@academico.ufs.br
-Senha | Ar896422?
-
 
 <blockquote>
 <p>O ambiente usa apenas dados fictícios. Não insira informações pessoais ou sigilosas.</p>
