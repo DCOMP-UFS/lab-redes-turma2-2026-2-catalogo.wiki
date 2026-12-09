@@ -131,10 +131,11 @@ Você precisa de: **usuário e senha** (fornecidos pelo administrador), um **nav
 > **Importante:** o QR code contém a chave secreta da sua conta. Nunca publique nem compartilhe a imagem.
 
 ### 4.3 Entradas seguintes
-Usuário	Senha
-avaliador1	Avaliador@2026#1
-avaliador2	Avaliador@2026#2
-avaliador3	Avaliador@2026#3
+|Usuário|Senha|
+|---|---|
+|avaliador1|Avaliador@2026#1|
+|avaliador2|Avaliador@2026#2|
+|avaliador3|Avaliador@2026#3|
 ---
 
 ## 5. Usando a sessão remota
