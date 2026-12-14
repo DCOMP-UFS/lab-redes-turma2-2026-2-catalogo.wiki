@@ -29,7 +29,7 @@ As especificações são uma referência para um piloto, não requisitos medidos
 
 ## 4. Apresentação e demonstração
 
-**[Acessar a página de apresentação do RotaRelevo](https://fittrackee-em-campo.vercel.app/)**
+**[Acessar a página de apresentação do RotaRelevo](https://100.61.66.25/)**
 
 A página apresenta o projeto, inclui um vídeo curto de treinamento e reúne os materiais da demonstração. Na seção **Demonstração**, você pode baixar o arquivo GPX de exemplo ou abrir a atividade pública para explorar o mapa e o perfil de elevação. O percurso fictício tem **774 m**, dura **8 min 35 s** e chega a **26 m de altitude máxima**.
 
