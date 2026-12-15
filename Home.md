@@ -21,6 +21,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 | **AcervoUno** | *(ANA JÚLIA BARBOSA FONTES DE SOUZA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./AcervoUno) |
 | **Mynva** | *(DAVI SANTOS DO NASCIMENTO)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Mynva) |
 | **LabCofre** | *(IAGO LUCAS SANTOS MARQUES DE SOUZA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./LabCofre) |
+| **eLabFTW** | *(SILAS SANTOS DA SILVA)* | 🔴 Alto *(acima de R$ 200.000)* | [📘 Acessar Manual](./eLabFTW) |
 | **Mnevora** | *(MACIELE RAMOS TEIXEIRA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Mnevora) |
 | **BentoPDF** | *(RAFAEL SOUZA PRATA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./BentoPDF) |
 
@@ -134,7 +135,6 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 | **FundamentoDados** | *(IASMIN VICTÓRIA TEIXEIRA BARRETO)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./FundamentoDados) |
 | **Produto3** | *(IURI MAURICIO MAIA PEREIRA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Produto3) |
 | **PsiCofre** | *(PABLO VINÍCIUS VIEIRA SANTOS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./PsiCofre) |
-| **Produto5** | *(SILAS SANTOS DA SILVA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Produto5) |
 | **Produto6** | *(VINICIUS MORAIS SOUZA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Produto6) |
 | **NutriColeta** | *(YAN VICTOR ARAUJO DO NASCIMENTO)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./NutriColeta) |
 
