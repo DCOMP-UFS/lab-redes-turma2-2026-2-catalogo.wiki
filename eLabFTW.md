@@ -14,7 +14,7 @@ O acesso é realizado por meio de um navegador web, mediante autenticação indi
 
 
 
-**Serviço eLabFTW:** http://98.93.222.204/
+**Serviço eLabFTW:** https://44.213.45.250
 
 ## 3. Funcionalidades
 
