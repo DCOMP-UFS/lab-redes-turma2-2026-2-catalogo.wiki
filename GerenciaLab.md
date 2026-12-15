@@ -50,7 +50,7 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, sua institui�
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração:
 
-- **Link de Acesso (AWS):** `http://ec2-18-234-60-47.compute-1.amazonaws.com/`
+- **Link de Acesso (AWS):** `http://ec2-100-54-107-111.compute-1.amazonaws.com`
 - **Usuário de teste:** rodrigo.santana@dcomp.ufs.br
 - **Senha:** 3eQ1s\S^2G|:
 
