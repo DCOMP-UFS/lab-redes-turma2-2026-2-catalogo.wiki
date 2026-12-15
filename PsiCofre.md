@@ -55,28 +55,24 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, o grupo preci
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso (Nuvem):** 
+* **Link de Acesso (Nuvem):** [https://psicofre.98-87-104-185.sslip.io](https://psicofre.98-87-104-185.sslip.io)
 * **Usuário:** `avaliador`
 * **Senha:** `12345678`
 
 ### Roteiro de Avaliação Rápida (3 minutos):
-1. **Painel Principal:** Ao entrar, observe o resumo do seu espaço: quantidade de arquivos enviados, espaço utilizado e os envios mais recentes.
-2. **Enviar um arquivo:** Clique em **Upload** no menu lateral e arraste qualquer arquivo de teste (um PDF ou imagem). Antes de enviar, abra as **opções** e experimente definir uma **senha**, uma **data de expiração** ou um **limite de visualizações**. Ao final, o sistema gera um link pronto para compartilhar.
-3. **Organizar e consultar:** Acesse **Files** para ver seus arquivos, pré-visualizar e copiar links, e **Folders** para criar uma pasta (por exemplo, "Projeto Escalas 2026") e mover o arquivo para ela.
-4. **Encurtar um link:** Em **URLs**, cole um endereço longo (por exemplo, o de um formulário de pesquisa) e gere um link curto para divulgação.
+1. **Painel Principal:** Ao entrar, observe em **Início** o resumo do seu espaço: quantidade de arquivos enviados, espaço utilizado e os envios mais recentes.
+2. **Enviar um arquivo:** Clique em **Enviar** no menu lateral e arraste qualquer arquivo de teste (um PDF ou imagem). Antes de enviar, abra as **opções** e experimente definir uma **senha**, uma **data de expiração** ou um **limite de visualizações**. Ao final, o sistema gera um link pronto para compartilhar.
+3. **Organizar e consultar:** Acesse **Arquivos** para ver seus arquivos, pré-visualizar e copiar links, e **Pastas** para criar uma pasta (por exemplo, "Projeto Escalas 2026") e mover o arquivo para ela.
+4. **Encurtar um link:** Em **Links curtos**, cole um endereço longo (por exemplo, o de um formulário de pesquisa) e gere um link curto para divulgação.
 
-*(Nota: Este ambiente na nuvem utiliza apenas arquivos fictícios para demonstração. Não envie dados reais ou pessoais. O endereço é fixo e o ambiente fica disponível durante as sessões de avaliação da turma, podendo ser reiniciado sem aviso.)*
+*(Nota: Este ambiente na nuvem utiliza apenas arquivos fictícios para demonstração. Não envie dados reais ou pessoais e **não altere a senha da conta de demonstração**, pois ela é compartilhada entre os avaliadores. O endereço é fixo e o ambiente fica disponível durante as sessões de avaliação da turma.)*
 
 ### Primeiros Passos para Novos Usuários
 1. Abra o navegador (Chrome, Firefox ou Edge) em qualquer computador da rede do grupo e digite o endereço do PsiCofre informado pela equipe técnica.
 2. Entre com o usuário e a senha recebidos do coordenador do grupo.
-3. No primeiro acesso, vá em **Settings** e troque a senha. Recomendamos ativar a **verificação em duas etapas**, usando um aplicativo autenticador no celular.
-4. Pronto: envie arquivos em **Upload**, organize em **Folders** e compartilhe usando o link gerado.
+3. No primeiro acesso, vá em **Configurações** (menu do seu nome, no canto superior direito) > **Account** e troque a senha.
+4. Pronto: envie arquivos em **Enviar**, organize em **Pastas** e compartilhe usando o link gerado.
 
-### Vídeos de Treinamento Rápido
-* **Vídeos:** 
-
----
 
 ## 5. Suporte e Implantação
 
