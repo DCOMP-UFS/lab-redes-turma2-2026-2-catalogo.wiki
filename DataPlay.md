@@ -3,7 +3,7 @@
 **Empresa Fornecedora:** Sibele Oliveira Cruz  
 **Categoria:** Business Intelligence / Análise de Dados *(ou Serviço Web e Forms)*  
 **Software Implantado:** Redash v26.9.0 (Open Source)  
-**Endereço de Acesso (Produção/Homologação):** `http://54.82.126.6`
+**Endereço de Acesso (Produção/Homologação):** `http://52.21.243.151`
 
 ---
 
@@ -57,4 +57,4 @@ O Redash opera inteiramente via navegador web, dispensando a instalação de sof
 1. **Abra o Navegador Web:** Em qualquer estação de trabalho conectada à rede, abra um navegador atualizado (Google Chrome, Mozilla Firefox, Microsoft Edge ou Safari).
 2. **Informe o Endereço do Serviço:** Na barra de endereços, digite o IP público do servidor precedido obrigatoriamente por `http://`:
    ```text
-   http://54.82.126.6
+   http://52.21.243.151
