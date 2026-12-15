@@ -152,7 +152,7 @@ Verificar se o contêiner está em execução:
 
 Após a inicialização, acessar pelo navegador:
 
-    http://34.205.25.76:5230
+    http://32.200.91.60:5230
 
 Substituir `IP_PUBLICO_DA_INSTANCIA` pelo IPv4 público apresentado no
 console da AWS.
