@@ -28,7 +28,7 @@ A plataforma disponibiliza os seguintes recursos:
 - Armazenamento de documentos e anexos;
 - Gerenciamento de usuários e permissões;
 - Histórico de registros e alterações;
--[`Entenda melhor`](https://guia-elabftw.netlify.app/).
+- [`Entenda melhor`](https://guia-elabftw.netlify.app/).
 
 ## 4. Infraestrutura utilizada
 
