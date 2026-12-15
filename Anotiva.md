@@ -79,7 +79,7 @@ para executar a aplicação.
 
 O ambiente implantado pode ser acessado pelo navegador:
 
--   **Link de acesso:** http://34.205.25.76:5230
+-   **Link de acesso:** http://32.200.91.60:5230
 
 O endereço utiliza o IPv4 público da instância EC2. Caso esse endereço
 seja alterado pela AWS, será necessário atualizar o link.
