@@ -12,9 +12,9 @@ A plataforma está hospedada em uma instância Amazon EC2, utilizando Ubuntu Ser
 
 O acesso é realizado por meio de um navegador web, mediante autenticação individual.
 
-
-
 **Serviço eLabFTW:** https://44.213.45.250
+**Email:**visitante@email.com
+**Senha:**visitante123
 
 ## 3. Funcionalidades
 
@@ -26,6 +26,8 @@ A plataforma disponibiliza os seguintes recursos:
 - Armazenamento de documentos e anexos;
 - Gerenciamento de usuários e permissões;
 - Histórico de registros e alterações.
+
+[`Entenda melhor`](https://guia-elabftw.netlify.app/)
 
 ## 4. Infraestrutura utilizada
 
