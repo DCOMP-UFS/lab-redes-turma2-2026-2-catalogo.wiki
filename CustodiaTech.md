@@ -47,7 +47,7 @@ Para que nossa equipe instale o sistema e ele opere com estabilidade e capacidad
 
 Antes de concluir a implantação física local, gestores e pesquisadores podem testar todas as funcionalidades da plataforma através do nosso ambiente de demonstração hospedado na nuvem (**Amazon EC2**):
 
-* **Link de Acesso (Nuvem):** `http://IP-PÚBLICO:8000`
+* **Link de Acesso (Nuvem):** `http://100.52.158.53:8000`
 * **Usuário:** `admin`
 * **Senha:** `Lepp@Ufs2026`
 
