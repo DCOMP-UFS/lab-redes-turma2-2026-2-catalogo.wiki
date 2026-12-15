@@ -59,7 +59,7 @@ O projeto físico contém estimativas, não comprovação de compra ou instalaç
 
 Antes de adquirir os equipamentos ou agendar a instalação local, o grupo pode avaliar as funcionalidades do piloto em um ambiente de demonstração hospedado na Amazon Web Services. A versão disponível utiliza um artigo científico de acesso aberto, com consulta a trechos e geração de respostas em português.
 
-* **Link de Acesso (Nuvem):** [https://senm-chat.3-82-11-119.sslip.io](https://senm-chat.3-82-11-119.sslip.io)
+* **Link de Acesso (Nuvem):** [https://senm-chat.107-20-59-245.sslip.io/](https://senm-chat.107-20-59-245.sslip.io/)
 * **Usuário:** Não se aplica ao modo de acesso compartilhado do piloto.
 * **Senha:** Dispensada se a proteção da instância tiver sido desativada conforme o procedimento de demonstração; caso a tela ainda solicite senha, pedir acesso ao responsável. A remoção não foi confirmada no registro da elaboração deste manual.
 
