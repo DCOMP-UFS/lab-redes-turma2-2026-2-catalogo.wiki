@@ -133,7 +133,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 | **NexoColeta** | *(FERNANDA SILVA FARIAS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./NexoColeta) |
 | **FundamentoDados** | *(IASMIN VICTÓRIA TEIXEIRA BARRETO)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./FundamentoDados) |
 | **Produto3** | *(IURI MAURICIO MAIA PEREIRA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Produto3) |
-| **Produto4** | *(PABLO VINÍCIUS VIEIRA SANTOS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Produto4) |
+| **PsiCofre** | *(PABLO VINÍCIUS VIEIRA SANTOS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Produto4) |
 | **Produto5** | *(SILAS SANTOS DA SILVA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Produto5) |
 | **Produto6** | *(VINICIUS MORAIS SOUZA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Produto6) |
 | **NutriColeta** | *(YAN VICTOR ARAUJO DO NASCIMENTO)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./NutriColeta) |
