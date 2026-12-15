@@ -121,7 +121,7 @@ Cada sessão gráfica consome entre 1 e 5 Mbps. Para 48 sessões, cerca de 240 M
 Você precisa de: **usuário e senha** (fornecidos pelo administrador), um **navegador** e um **app autenticador** no celular.
 
 ### 4.2 Passo a passo do primeiro acesso
-1. Abra o navegador e entre em `https://98.93.229.193/#/`.
+1. Abra o navegador e entre em `https://44.220.152.12/#/`.
 2. Na primeira vez, o navegador avisa que o certificado não é confiável (certificado interno). Clique em **Avançado** e depois em **Continuar**.
 3. Digite seu **usuário** e **senha** e clique em **Entrar**.
 4. Aparece um **QR code**. No celular, abra o app autenticador, toque em **adicionar conta** e escaneie o QR code.
