@@ -46,7 +46,7 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, sua institui�
 | **Computadores de Trabalho** | Desktop com 8 GB de RAM e navegador atualizado | Sim | Estações onde a equipe registra gastos e consulta relatórios. Não é preciso instalar nenhum programa. |
 | **Impressora Multifuncional** | Impressora com scanner, conectada à rede | Recomendado | Digitalização de notas fiscais e comprovantes e impressão de relatórios. |
 
-> **Resumo para o Setor de Compras:** Caso o laboratório já possua rede cabeada, roteador e computadores funcionando, o único investimento em hardware será a compra de 1 mini PC dedicado, 1 nobreak e 1 HD externo para backup (cerca de R$ 7 mil). O orçamento completo está no [BOM](https://github.com/MarcusMartins1/labredes/blob/main/docs/04-bom-orcamento.md).
+> **Resumo para o Setor de Compras:** Caso o laboratório já possua rede cabeada, roteador e computadores funcionando, o único investimento em hardware será a compra de 1 mini PC dedicado, 1 nobreak e 1 HD externo para backup (cerca de R$ 7 mil).
 
 ---
 
@@ -97,5 +97,3 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode te
 * **Empresa Responsável:** Marcus Martins
 * **Consultor Técnico:** Marcus Martins
 * **Prazo de Instalação Local:** 3 a 5 dias úteis após a entrega dos equipamentos (incluindo cabeamento, certificação dos pontos e treinamento)
-* **Página do serviço:** https://marcusmartins1.github.io/labredes/
-* **Repositório do projeto (documentação técnica):** https://github.com/MarcusMartins1/labredes
