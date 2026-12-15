@@ -54,7 +54,7 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, sua institui�
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso (Nuvem):** `http://98.89.22.40`
+* **Link de Acesso (Nuvem):** `http://3.80.52.17`
 * **Usuário:** `demo@verbaclara.com`
 * **Senha:** `S1mples`
 
