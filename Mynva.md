@@ -78,7 +78,7 @@ Antes da contratação e da aquisição do servidor, a organização pode avalia
 
 - **Link de acesso:** https://54-147-123-195.sslip.io/login?next=%2F
 - **Usuário de demonstração:** [Admin]
-- **Senha de demonstração:** [Admin123]
+- **Senha de demonstração:** [admin123]
 
 ### Roteiro de avaliação rápida (3 minutos)
 
