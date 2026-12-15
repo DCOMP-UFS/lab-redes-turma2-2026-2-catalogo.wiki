@@ -111,8 +111,8 @@ Antes da implantação local, é possível conhecer a solução pelo ambiente de
 | Campo | Informação |
 |---|---|
 | Link de acesso | https://chartbrew-ufs.duckdns.org |
-| Usuário | teste@gmail.com |
-| Senha | Teste1234 |
+| Usuário | thayfigueiredo2003@gmail.com |
+| Senha | thayla2003 |
 | Permissão | Visualização e edição dos painéis |
 
 ### 4.1. Roteiro de avaliação rápida (3 minutos)
