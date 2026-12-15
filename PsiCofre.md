@@ -56,8 +56,8 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, o grupo preci
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem:
 
 * **Link de Acesso (Nuvem):** 
-* **Usuário:** 
-* **Senha:** 
+* **Usuário:** `avaliador`
+* **Senha:** `12345678`
 
 ### Roteiro de Avaliação Rápida (3 minutos):
 1. **Painel Principal:** Ao entrar, observe o resumo do seu espaço: quantidade de arquivos enviados, espaço utilizado e os envios mais recentes.
