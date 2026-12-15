@@ -58,3 +58,4 @@ O Redash opera inteiramente via navegador web, dispensando a instalação de sof
 2. **Informe o Endereço do Serviço:** Na barra de endereços, digite o IP público do servidor precedido obrigatoriamente por `http://`:
    ```text
    http://52.21.243.151
+3. **Login:** Digite o e-mail `sibeleoliveirac@academico.ufs.br` e a senha `202479@Ju`
