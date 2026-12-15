@@ -58,6 +58,8 @@ Antes de concluir a implantação física local, gestores e pesquisadores podem 
 
 *(Nota: Este ambiente na nuvem utiliza uma instância de demonstração hospedada na AWS para fins de homologação e apresentação acadêmica.)*
 
+### 🎬 Demonstração em Vídeo
+* **[Assistir ao vídeo de demonstração da execução do ArchiveBox](https://drive.google.com/file/d/1mLDSxxjBdgIZzwLhMEPQEQcIggfKM2rg/view?usp=sharing)**
 ---
 
 ## 5. Suporte e Implantação
