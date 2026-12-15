@@ -51,6 +51,7 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode te
 * **Servidor DNS para Testes de Terminal:** `3.81.39.230` (Porta `53` UDP/TCP)
 * **Usuário:** `admin`
 * **Senha:** `Admin123`
+* **DNS pública:** `ec2-3-81-39-230.compute-1.amazonaws.com`
 * **Vídeo Demonstrativo (Screencast):** [Assistir ao Tour Guiado no Google Drive](https://drive.google.com/file/d/134v_aVQ2Rp9IgHL8uspNMXKLfRG_ft8P/view?usp=drive_link)
 
 ### Roteiro de Avaliação Rápida (3 minutos):
