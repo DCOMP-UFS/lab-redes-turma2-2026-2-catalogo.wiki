@@ -79,13 +79,6 @@ Estimativa orçamentária baseada em equipamentos de padrão corporativo (especi
 5. Utilize o painel lateral esquerdo (**Camadas**) para ativar ou sobrepor os limites municipais de Sergipe e os indicadores temáticos da solução.
 6. Clique sobre qualquer município ou ponto mapeado para abrir a janela de atributos e consultar os dados tabulares associados.
 
-### 4.2 Acesso Administrativo (Publicação e Gestão de Camadas)
-1. Acesse diretamente [http://3.228.242.200/login](http://3.228.242.200/login) (ou clique em **Acessar Mapa Interativo** na Landing Page).
-2. Informe as credenciais administrativas do projeto:
-   - **Usuário:** `administrator`
-   - **Senha:** *(fornecida na documentação de implantação / ambiente de testes)*
-3. Acesse o **Painel de Controle** para criar novos grupos de recursos, importar arquivos geoespaciais (`Shapefile`, `GeoJSON`, `GeoTIFF`) e configurar estilos visuais (`QML`).
-
 ---
 
 ## 5. Vídeos de Treinamento Rápido (Screencasts)
