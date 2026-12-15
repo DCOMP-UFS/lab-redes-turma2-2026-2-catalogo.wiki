@@ -67,7 +67,7 @@ Caso a instituição já possua roteador, switch e cabeamento estruturado funcio
 
 Antes de contratar a implantação definitiva ou adquirir os equipamentos, a instituição poderá conhecer a plataforma NutriColeta por meio do ambiente de demonstração disponibilizado para avaliação.
 
-**Link de acesso:** http://13.218.228.147/index.php/admin
+**Link de acesso:** http://100.53.194.88/index.php/admin
 
 **Usuário:** `admin`
 
