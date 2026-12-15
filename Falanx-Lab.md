@@ -16,6 +16,38 @@ O que o gestor ganha:
 
 Serviços do servidor: Nginx (página de treinamento e acesso ao Grafana), ejabberd (lobby XMPP), Prometheus com node-exporter (métricas) e Grafana (painéis).
 
+## Implantação na AWS
+
+Além do laboratório físico, os mesmos serviços foram publicados em uma instância EC2 (AWS Academy, região us-east-1, Ubuntu Server, 8 GB de memória). A implantação usa o `docker-compose.yml` da pasta `iac` do repositório do projeto.
+
+**IP público (Elastic IP):** `98.89.183.140`
+
+| Serviço | Endereço |
+| --- | --- |
+| Página de treinamento | `http://98.89.183.140` |
+| Painel de monitoramento (Grafana) | `http://98.89.183.140/grafana/` |
+| Lobby XMPP (ejabberd) | `98.89.183.140`, porta TCP 5222 |
+
+O usuário do Grafana é `admin`. A senha fica no arquivo `.env` do servidor e não é publicada nesta página.
+
+Para usar os nomes do laboratório (`jogo.lab.local` e `lab.local`) a partir de qualquer computador, adicione esta linha ao arquivo `hosts`:
+
+```
+98.89.183.140  jogo.lab.local lab.local
+```
+
+No Linux e no macOS o arquivo é `/etc/hosts`. No Windows é `C:\Windows\System32\drivers\etc\hosts`.
+
+Portas liberadas no Security Group da instância:
+
+| Porta | Protocolo | Uso |
+| --- | --- | --- |
+| 22 | TCP | SSH (restrito aos IPs do administrador) |
+| 80 | TCP | Nginx (página de treinamento e Grafana) |
+| 5222 | TCP | Lobby XMPP (ejabberd) |
+
+> O ambiente na AWS fica disponível enquanto a instância estiver em execução. Fora desse período os endereços acima não respondem.
+
 ## Vídeos de treinamento rápido
 
 Screencasts de 2 a 3 minutos, a gravar e linkar aqui:
@@ -53,9 +85,11 @@ Se a criação de conta pelo próprio jogo não funcionar, o administrador pode 
 docker compose exec ejabberd bin/ejabberdctl register usuario lab.local senha
 ```
 
+**Fora do laboratório (acesso à implantação na AWS):** adicione a linha de `hosts` da seção "Implantação na AWS" e siga os mesmos passos. Os nomes `jogo.lab.local` e `lab.local` passam a apontar para `98.89.183.140`.
+
 ## Guia do gestor: acompanhar o servidor
 
-O painel fica em `http://jogo.lab.local/grafana/`, com o usuário `admin` e a senha definida no arquivo `.env`. Na primeira vez, faça uma única vez:
+O painel fica em `http://jogo.lab.local/grafana/` (na AWS, `http://98.89.183.140/grafana/`), com o usuário `admin` e a senha definida no arquivo `.env`. Na primeira vez, faça uma única vez:
 
 1. Abra **Connections**, depois **Data sources**, e clique em **Add data source**.
 2. Escolha **Prometheus**, informe a URL `http://prometheus:9090` e clique em **Save & test**.
@@ -81,6 +115,16 @@ Os limites são sugestões de partida e podem ser ajustados depois de observar o
 | 5 | Abrir `http://jogo.lab.local/grafana/` | Gráficos de CPU, memória e rede do servidor |
 | 6 | Tentar acessar `10.10.10.1` de uma estação | Bloqueado pela regra 9 do firewall |
 
+Roteiro equivalente para a implantação na AWS (os passos 1, 4 e 6 não se aplicam, porque dependem da rede física):
+
+| Passo | Ação | Resultado esperado |
+| --- | --- | --- |
+| 1 | Abrir `http://98.89.183.140` | A página de treinamento carrega |
+| 2 | Abrir `http://98.89.183.140/grafana/` | Tela de login do Grafana |
+| 3 | Entrar com `admin` e a senha do `.env` | Painel do Grafana abre |
+| 4 | Abrir o lobby no 0 A.D. com o servidor `lab.local` (com a linha de `hosts`) | Login aceito |
+| 5 | Ver o painel 1860 | Gráficos de CPU, memória e rede da instância |
+
 ## Solução de problemas
 
 | Sintoma | O que verificar |
@@ -91,6 +135,9 @@ Os limites são sugestões de partida e podem ser ajustados depois de observar o
 | Login do lobby recusado | `docker compose logs ejabberd`; usuário cadastrado em `lab.local` |
 | Lobby conecta, mas a partida não inicia | Porta UDP 20595 liberada no computador de quem hospeda; ambos na VLAN 30 |
 | Gráficos vazios no Grafana | Alvo `servidor-linux` como `UP` no Prometheus; IP correto em `prometheus.yml` |
+| Na AWS, `98.89.183.140` não responde | Instância em execução; portas 80 e 5222 no Security Group; `docker compose ps` na pasta `iac` |
+| Na AWS, o SSH não conecta | Regra da porta 22 no Security Group com o IP atual do administrador |
+| Na AWS, o endereço mudou | O Elastic IP foi liberado ou a instância foi recriada; atualizar esta página |
 
 ## Contato
 
