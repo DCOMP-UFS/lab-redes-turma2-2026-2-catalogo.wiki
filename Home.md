@@ -84,7 +84,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 | **UrbanSense** | *(ADAM GUILHERME MENDES LIMA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./UrbanSense) |
 | **ConnectGeo** | *(BRENNO PHELIPE SILVA DOS SANTOS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./ConnectGeo) |
 | **SCCPRemote** | *(GIAN GLAUBERTY SANTOS NASCIMENTO)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./SCCPRemote) |
-| **AegisDNS** | *(PAULO HENRIQUE CARVALHO DE ANDRADE)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./AegisDNS) |
+| **AegisDNS** | *(PAULO HENRIQUE CARVALHO DE ANDRADE)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./AegisDNS) |
 | **LinkVigia** | *(PEDRO MIGUEL CASTRO FRANÇA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./LinkVigia) |
 | **RPR ShieldGeo** | *(RIAN PURIFICAÇÃO DE OLIVEIRA)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./RPR-ShieldGeo) |
 | **Activy Watch** | *(WANESSA SILVA SANTOS)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Activy-Watch) |
