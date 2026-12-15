@@ -56,6 +56,14 @@ Para que nossa equipe realize a implantação e o serviço opere adequadamente, 
 
 <blockquote>
 <p>O ambiente usa apenas dados fictícios. Não insira informações pessoais ou sigilosas.</p>
+
+Item | Informação
+-- | --
+Endereço (nuvem) | http://100.53.142.28:3000 (LEIA O TEXTO LOGO ABAIXO EM CASO DE ERRO!)
+E-mail | ariel520@academico.ufs.br
+Senha | Ar896422?
+
+
 </blockquote>
 <h3>Se o acesso for bloqueado pela rede (ex.: rede da universidade)</h3>
 <p>Algumas redes institucionais bloqueiam endereços de IP direto e portas não padrão, e o navegador exibe a mensagem <em>"Application Blocked"</em>. Nesse caso, o ambiente continua funcionando e o acesso é liberado com a extensão <strong>Browsec</strong>, que encaminha o tráfego do navegador por um servidor externo:</p>
