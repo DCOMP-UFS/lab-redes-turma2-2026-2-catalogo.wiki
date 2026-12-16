@@ -54,7 +54,7 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode av
 - 🔑 **Senha de Teste:** Qualquer senha de demonstração *(ex.: `1234`)*
 
 ### ⏱️ Roteiro de Avaliação Rápida:
-1. **Painel Principal:** Acesse a página de apresentação (`http://3.80.93.71/`) para visualizar o resumo da arquitetura de proteção e o botão de acesso direto ao ambiente de demonstração.
+1. **Painel Principal:** Acesse a página de apresentação (`http://54.209.10.60/`) para visualizar o resumo da arquitetura de proteção e o botão de acesso direto ao ambiente de demonstração.
 2. **Simulação Prática (Console Web):** Clique no botão para abrir o console monitorado (`:8080/admin`) no navegador e comprove como o sistema registra imediatamente cada tentativa de acesso externo.
 3. **Auditoria de Acesso Restrito:** Conecte-se ao terminal de demonstração, liste os arquivos internos (`ls`) e tente abrir um documento sensível (`cat laudos_barragens_2026.pdf`) para observar o bloqueio imediato (*Permission denied*) e o registro completo de auditoria (data, hora, origem e ações executadas).
 
