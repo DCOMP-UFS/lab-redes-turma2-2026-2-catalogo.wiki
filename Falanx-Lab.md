@@ -28,7 +28,7 @@ Além do laboratório físico, os mesmos serviços foram publicados em uma inst�
 | Painel de monitoramento (Grafana) | `http://98.89.183.140/grafana/` |
 | Lobby XMPP (ejabberd) | `98.89.183.140`, porta TCP 5222 |
 
-O usuário do Grafana é `admin`. A senha fica no arquivo `.env` do servidor e não é publicada nesta página.
+A conta administrativa do Grafana é restrita ao responsável pelo projeto. Quem for avaliar usa a conta de leitura descrita na seção "Acesso para avaliação".
 
 Para usar os nomes do laboratório (`jogo.lab.local` e `lab.local`) a partir de qualquer computador, adicione esta linha ao arquivo `hosts`:
 
@@ -47,6 +47,28 @@ Portas liberadas no Security Group da instância:
 | 5222 | TCP | Lobby XMPP (ejabberd) |
 
 > O ambiente na AWS fica disponível enquanto a instância estiver em execução. Fora desse período os endereços acima não respondem.
+
+## Acesso para avaliação
+
+Todos os serviços estão no ar em `98.89.183.140`, sem necessidade de VPN ou SSH. Quem for avaliar o projeto pode usar as contas abaixo.
+
+| Serviço | Endereço | Acesso |
+| --- | --- | --- |
+| Página de treinamento | `http://98.89.183.140` | Livre |
+| Painel de monitoramento (Grafana) | `http://98.89.183.140/grafana/` | Usuário `avaliador`, senha `Avaliador@2026` (somente leitura) |
+| Lobby do 0 A.D. | Servidor `lab.local` | Usuário `avaliador`, senha `Avaliador@2026`, ou criar uma conta no próprio jogo |
+
+No painel, abra **Dashboards → Node Exporter Full** e escolha **Last 15 minutes** no canto superior direito.
+
+Para entrar no lobby pelo 0 A.D., adicione ao arquivo `hosts` do computador:
+
+```
+98.89.183.140  jogo.lab.local lab.local
+```
+
+As contas `avaliador` são exclusivas para avaliação: no Grafana o papel é *Viewer*, que permite ver os painéis mas não alterar nada.
+
+**Disponibilidade:** o ambiente roda no AWS Academy Learner Lab e só responde enquanto a sessão do laboratório está ativa. Se algum endereço não abrir, avise o autor para reiniciar a instância.
 
 ## Vídeos de treinamento rápido
 
@@ -121,7 +143,7 @@ Roteiro equivalente para a implantação na AWS (os passos 1, 4 e 6 não se apli
 | --- | --- | --- |
 | 1 | Abrir `http://98.89.183.140` | A página de treinamento carrega |
 | 2 | Abrir `http://98.89.183.140/grafana/` | Tela de login do Grafana |
-| 3 | Entrar com `admin` e a senha do `.env` | Painel do Grafana abre |
+| 3 | Entrar com `avaliador` e a senha da seção "Acesso para avaliação" | Painel do Grafana abre |
 | 4 | Abrir o lobby no 0 A.D. com o servidor `lab.local` (com a linha de `hosts`) | Login aceito |
 | 5 | Ver o painel 1860 | Gráficos de CPU, memória e rede da instância |
 
