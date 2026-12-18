@@ -3,6 +3,16 @@ Rede de laboratório para 30 estações, com um servidor Linux que hospeda o lob
 
 **Autor:** Renner do Nascimento Brito
 
+## Acesso ao Grafana
+
+**Link:** http://98.89.183.140/grafana/
+
+**Usuário:** `admin`
+
+**Senha:** `TroqueEstaSenha123`
+
+No painel, abra **Dashboards → Node Exporter Full** e escolha **Last 15 minutes** no canto superior direito.
+
 ## Resumo da solução
 
 A rede é dividida em três VLANs: Gerência (equipamentos de rede), Servidores (o servidor Linux) e Usuários (as 30 estações). As estações alcançam o servidor apenas nas portas necessárias e não alcançam a Gerência.
@@ -20,24 +30,6 @@ Serviços do servidor: Nginx (página de treinamento e acesso ao Grafana), ejabb
 
 Além do laboratório físico, os mesmos serviços foram publicados em uma instância EC2 (AWS Academy, região us-east-1, Ubuntu Server, 8 GB de memória). A implantação usa o `docker-compose.yml` da pasta `iac` do repositório do projeto.
 
-**IP público (Elastic IP):** `98.89.183.140`
-
-| Serviço | Endereço |
-| --- | --- |
-| Página de treinamento | `http://98.89.183.140` |
-| Painel de monitoramento (Grafana) | `http://98.89.183.140/grafana/` |
-| Lobby XMPP (ejabberd) | `98.89.183.140`, porta TCP 5222 |
-
-A conta administrativa do Grafana é restrita ao responsável pelo projeto. Quem for avaliar usa a conta de leitura descrita na seção "Acesso para avaliação".
-
-Para usar os nomes do laboratório (`jogo.lab.local` e `lab.local`) a partir de qualquer computador, adicione esta linha ao arquivo `hosts`:
-
-```
-98.89.183.140  jogo.lab.local lab.local
-```
-
-No Linux e no macOS o arquivo é `/etc/hosts`. No Windows é `C:\Windows\System32\drivers\etc\hosts`.
-
 Portas liberadas no Security Group da instância:
 
 | Porta | Protocolo | Uso |
@@ -46,29 +38,7 @@ Portas liberadas no Security Group da instância:
 | 80 | TCP | Nginx (página de treinamento e Grafana) |
 | 5222 | TCP | Lobby XMPP (ejabberd) |
 
-> O ambiente na AWS fica disponível enquanto a instância estiver em execução. Fora desse período os endereços acima não respondem.
-
-## Acesso para avaliação
-
-Todos os serviços estão no ar em `98.89.183.140`, sem necessidade de VPN ou SSH. Quem for avaliar o projeto pode usar as contas abaixo.
-
-| Serviço | Endereço | Acesso |
-| --- | --- | --- |
-| Página de treinamento | `http://98.89.183.140` | Livre |
-| Painel de monitoramento (Grafana) | `http://98.89.183.140/grafana/` | Usuário `avaliador`, senha `Avaliador@2026` (somente leitura) |
-| Lobby do 0 A.D. | Servidor `lab.local` | Usuário `avaliador`, senha `Avaliador@2026`, ou criar uma conta no próprio jogo |
-
-No painel, abra **Dashboards → Node Exporter Full** e escolha **Last 15 minutes** no canto superior direito.
-
-Para entrar no lobby pelo 0 A.D., adicione ao arquivo `hosts` do computador:
-
-```
-98.89.183.140  jogo.lab.local lab.local
-```
-
-As contas `avaliador` são exclusivas para avaliação: no Grafana o papel é *Viewer*, que permite ver os painéis mas não alterar nada.
-
-**Disponibilidade:** o ambiente roda no AWS Academy Learner Lab e só responde enquanto a sessão do laboratório está ativa. Se algum endereço não abrir, avise o autor para reiniciar a instância.
+> O ambiente roda no AWS Academy Learner Lab e só responde enquanto a sessão do laboratório está ativa. Se o link do Grafana não abrir, avise o autor para reiniciar a instância.
 
 ## Vídeos de treinamento rápido
 
@@ -107,11 +77,9 @@ Se a criação de conta pelo próprio jogo não funcionar, o administrador pode 
 docker compose exec ejabberd bin/ejabberdctl register usuario lab.local senha
 ```
 
-**Fora do laboratório (acesso à implantação na AWS):** adicione a linha de `hosts` da seção "Implantação na AWS" e siga os mesmos passos. Os nomes `jogo.lab.local` e `lab.local` passam a apontar para `98.89.183.140`.
-
 ## Guia do gestor: acompanhar o servidor
 
-O painel fica em `http://jogo.lab.local/grafana/` (na AWS, `http://98.89.183.140/grafana/`), com o usuário `admin` e a senha definida no arquivo `.env`. Na primeira vez, faça uma única vez:
+O painel fica em `http://jogo.lab.local/grafana/`, com o usuário `admin` e a senha definida no arquivo `.env`. Na primeira vez, faça uma única vez:
 
 1. Abra **Connections**, depois **Data sources**, e clique em **Add data source**.
 2. Escolha **Prometheus**, informe a URL `http://prometheus:9090` e clique em **Save & test**.
@@ -137,30 +105,16 @@ Os limites são sugestões de partida e podem ser ajustados depois de observar o
 | 5 | Abrir `http://jogo.lab.local/grafana/` | Gráficos de CPU, memória e rede do servidor |
 | 6 | Tentar acessar `10.10.10.1` de uma estação | Bloqueado pela regra 9 do firewall |
 
-Roteiro equivalente para a implantação na AWS (os passos 1, 4 e 6 não se aplicam, porque dependem da rede física):
+Roteiro equivalente para a implantação na AWS (só o Grafana):
 
 | Passo | Ação | Resultado esperado |
 | --- | --- | --- |
-| 1 | Abrir `http://98.89.183.140` | A página de treinamento carrega |
-| 2 | Abrir `http://98.89.183.140/grafana/` | Tela de login do Grafana |
-| 3 | Entrar com `avaliador` e a senha da seção "Acesso para avaliação" | Painel do Grafana abre |
-| 4 | Abrir o lobby no 0 A.D. com o servidor `lab.local` (com a linha de `hosts`) | Login aceito |
-| 5 | Ver o painel 1860 | Gráficos de CPU, memória e rede da instância |
+| 1 | Abrir o link da seção "Acesso ao Grafana" | Tela de login do Grafana |
+| 2 | Entrar com o usuário e a senha da mesma seção | Painel do Grafana abre |
+| 3 | Abrir **Dashboards → Node Exporter Full** | Gráficos de CPU, memória e rede da instância |
 
 ## Solução de problemas
 
 | Sintoma | O que verificar |
 | --- | --- |
-| A estação não recebe IP | Cabo conectado e porta do switch na VLAN 30; serviço DHCP ativo no roteador |
-| `jogo.lab.local` não abre | Nome apontando para `10.10.20.10` no DNS (ou no arquivo `hosts`); teste `http://10.10.20.10` |
-| A página abre, mas o Grafana não | `docker compose ps` mostra o `grafana` em execução; senha do `.env` |
-| Login do lobby recusado | `docker compose logs ejabberd`; usuário cadastrado em `lab.local` |
-| Lobby conecta, mas a partida não inicia | Porta UDP 20595 liberada no computador de quem hospeda; ambos na VLAN 30 |
-| Gráficos vazios no Grafana | Alvo `servidor-linux` como `UP` no Prometheus; IP correto em `prometheus.yml` |
-| Na AWS, `98.89.183.140` não responde | Instância em execução; portas 80 e 5222 no Security Group; `docker compose ps` na pasta `iac` |
-| Na AWS, o SSH não conecta | Regra da porta 22 no Security Group com o IP atual do administrador |
-| Na AWS, o endereço mudou | O Elastic IP foi liberado ou a instância foi recriada; atualizar esta página |
-
-## Contato
-
-Responsável pelo projeto: Renner do Nascimento Brito. O código, os documentos de projeto lógico e físico e o passo a passo de implantação ficam no repositório do projeto, nas pastas `docs` e `iac`.
+| A estação não recebe IP | Cabo
